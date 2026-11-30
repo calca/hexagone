@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T12:19:21.864215+00:00",
+  "generated_at": "2026-11-30T13:39:29.062305+00:00",
   "source": "OpenStreetMap contributors (ODbL) · geo.api.gouv.fr / api-adresse.data.gouv.fr (Etalab) · Wikidata (CC0) · Wikipedia/Wikivoyage FR (CC BY-SA)",
   "stats": {
     "cities": 385,
@@ -28,10 +28,10 @@
       "monuments_historiques": [
         "Abbeville",
         "ancienne collégiale Saint-Vulfran",
+        "église Saint-Gilles d'Abbeville",
         "hôtel de ville d'Abbeville",
         "bains-douches d'Abbeville",
         "château de Bagatelle",
-        "église Saint-Gilles d'Abbeville",
         "église Notre-Dame de la Chapelle",
         "abbaye Notre-Dame de Willencourt"
       ],
@@ -208,11 +208,11 @@
         "arc de Campanus",
         "hôtel de ville d'Aix-les-Bains",
         "hôtel Bernascon",
-        "monument à l'Alsace et à la Lorraine",
         "casino Grand Cercle",
         "château de la Roche du Roi",
         "palais des congrès d'Aix-les-Bains",
-        "église Notre-Dame d'Aix-les-Bains"
+        "église Notre-Dame d'Aix-les-Bains",
+        "temple de Diane d'Aix-les-Bains"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Aix-les-Bains",
       "hotel_count": 1,
@@ -234,28 +234,19 @@
       "id": "ajaccio",
       "name": "Ajaccio",
       "insee": "2A004",
-      "wikidata": "Q40104",
+      "wikidata": null,
       "lat": 41.9228,
       "lon": 8.7058,
-      "population": 76320,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le diocèse d'Ajaccio se forme avant le VIe siècle, en témoigne une lettre datée d'août 601 du pape Grégoire le Grand à Boniface, qualifié de défenseur de la Corse, pour lui demander de régler le problème du diocèse, privé d'évêque depuis un certain temps. Les premiers édifices chrétiens datent de la même période. La ville décline progressivement dès le VIIe siècle lorsque la Corse est réunie sous l'égide d'un seul évêché, sans doute déplacé à l'ancienne cité romaine de Mariana. Ce n'est qu'à partir du XIe siècle, avec les privilèges accordés par les papes Grégoire VII puis Urbain II à l'évêque de Pise, que la cité médiévale sort de son déclin avec la restauration du diocèse. Néanmoins, la ville reste très peu peuplée, les historiens et les archéologues pensant même que les différents évêques jusqu'au XVe siècle résidaient à Bonifacio et non pas à Ajaccio. Les monnaies génoises se…",
       "attractions": [
         "Chapelle impériale",
         "Palais Fesch"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "musée de la Maison Bonaparte",
-        "cathédrale Notre-Dame-de-l'Assomption d'Ajaccio",
-        "citadelle d'Ajaccio",
-        "chapelle Impériale d'Ajaccio",
-        "phare des îles Sanguinaires",
-        "palais Lantivy",
-        "tour de la Parata",
-        "maison des Milelli"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Ajaccio",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -458,18 +449,16 @@
       "id": "alixan",
       "name": "Alixan",
       "insee": "26004",
-      "wikidata": "Q326786",
+      "wikidata": null,
       "lat": 44.9843,
       "lon": 5.0167,
-      "population": 2729,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Présence romaine : découvertes du XIXe siècle (monnaies, tuiles). À la suite de la guerre des Gaules, la fondation de la colonie de Valence entraîne la distribution de terres aux anciens légionnaires dans la plaine de Valence[réf. nécessaire].\n\n1067 : Alixan fait partie des possessions des évêques de Valence. À l'époque, ces évêques sont vassaux du Saint-Empire romain germanique[réf. nécessaire].\nLa terre était du patrimoine de l'église épiscopale de Valence dont les droits furent confirmés en 1107 par l'empereur Frédéric Ier.\nElle fut, dans un partage des biens de cette église, attribuée aux évêques qui la gardèrent jusqu'à la Révolution.\nDu milieu du XIIIe siècle au milieu du XIVe siècle : Alixan est la victime des guerres entre les comtes de Valentinois et les évêques de Valence qui durent presque un siècle. En 1357. Le village est détruit par un incendie provoqué par les troupes…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-Didier d'Alixan"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Alixan",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -489,11 +478,11 @@
       "id": "ales",
       "name": "Alès",
       "insee": "30007",
-      "wikidata": "Q193183",
+      "wikidata": null,
       "lat": 44.125,
       "lon": 4.0905,
-      "population": 46125,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Certaines dénominations de quartiers, comme Larnac ou Croupilhac, témoignent de l'existence d'exploitations agricoles à l'époque gallo-romaine[réf. nécessaire].\nLes fouilles sur la colline de l'Ermitage ont permis de mettre au jour des vestiges d'habitats gaulois du Ier siècle av. J.-C., dont une mosaïque de l'époque de Jules César (première moitié du Ier siècle av. J.-C.). Ses dimensions (35 m2) et la qualité de ses décors permettent de situer Alès comme un oppidum tirant profit de sa situation à la frontière de la Gaule indépendante et de la province romaine de Gaule transalpine pour établir un commerce fructueux.\nUn premier état de sol avec de la chaux a été retrouvé sous la mosaïque, datant de quelques années auparavant, ce qui laisse à penser qu'un « premier » état mosaïqué a existé.\n\nAlès était une cité sur la voie Régordane entre Le Puy-en-Velay et Saint-Gilles.\nLa Maison…",
       "attractions": [
         "Mine témoin",
@@ -504,17 +493,8 @@
         "Musée minéralogique de l'école des mines d'Alès"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Jean-Baptiste d'Alès",
-        "hôtel de ville d'Alès",
-        "fort d'Alès",
-        "oppidum d'Alès",
-        "casernes Thoiras",
-        "palais épiscopal d'Alès",
-        "orgue de tribune de la cathédrale Saint-Jean-Baptiste d'Alès",
-        "monument aux morts d'Alès"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Alès",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -742,12 +722,12 @@
       "monuments_historiques": [
         "mairie d'Anglet",
         "église Sainte-Marie d'Anglet",
-        "villa Arguia",
-        "villa Le Bungalow",
-        "villa El Hogar",
         "buffet à Anglet",
         "table à Anglet",
-        "ex-voto de goélette-franche"
+        "ex-voto de goélette-franche",
+        "villa Arguia",
+        "villa Le Bungalow",
+        "villa El Hogar"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Anglet",
       "hotel_count": 1,
@@ -1166,11 +1146,11 @@
         "cathédrale Sainte-Marie d'Auch",
         "musée des Amériques - Auch",
         "hôtel de ville d'Auch",
+        "Maison Fedel",
+        "square Jérôme-Cuzin",
         "prieuré de Saint-Orens d'Auch",
         "allées d'Étigny",
-        "carmel d'Auch",
-        "couvent des Carmélites d'Auch",
-        "couvent des Cordeliers d'Auch"
+        "carmel d'Auch"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Auch",
       "hotel_count": 1,
@@ -1322,10 +1302,10 @@
         "abbaye royale de Saint-Germain d'Auxerre",
         "tour de l'Horloge",
         "église Saint-Eusèbe d'Auxerre",
+        "monument aux morts d'Auxerre",
         "passage couvert Manifacier",
         "église Saint-Pierre d'Auxerre",
-        "théâtre d'Auxerre",
-        "palais épiscopal d'Auxerre"
+        "théâtre d'Auxerre"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Auxerre",
       "hotel_count": 2,
@@ -1682,11 +1662,11 @@
       "id": "beaune",
       "name": "Beaune",
       "insee": "21054",
-      "wikidata": "Q16121",
+      "wikidata": null,
       "lat": 47.0272,
       "lon": 4.8421,
-      "population": 20352,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La charte de franchise de la commune de Beaune confère à ses habitants droits et privilèges. Eudes III, duc de Bourgogne, permet à Beaune d’exister en tant qu’institution autonome dès 1203 sur le modèle de Dijon. Cette charte est conservée aux Archives municipales de Beaune.\n\nEn 1422, Nicolas Rolin devient le chancelier du duc de Bourgogne Philippe le Bon. Il fut très lié à Jean sans Peur, qui fut le parrain de son troisième fils. Veuf, il épouse en 1421, Guigone de Salins issue de la noblesse comtoise, avec qui il fonde les Hospices de Beaune, en 1443, où il crée en 1452 un nouvel ordre religieux : les sœurs hospitalières de Beaune. C'est lui qui commande le polyptyque du Jugement dernier au peintre flamand Rogier van der Weyden, pour les hospices.\n\nLes États de Bourgogne reconnaissent Louis XI comme souverain le 29 janvier 1477, à la mort de Charles le Téméraire. Avec l'occupation de…",
       "attractions": [
         "Hospices",
@@ -1699,17 +1679,8 @@
           "year": 2015
         }
       ],
-      "monuments_historiques": [
-        "Le Jugement dernier",
-        "hospices de Beaune",
-        "basilique Notre-Dame de Beaune",
-        "église Saint-Nicolas de Beaune",
-        "hôtel des ducs de Bourgogne de Beaune",
-        "maison du Colombier",
-        "tour de l'horloge de Beaune",
-        "porte Saint-Nicolas"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Beaune",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 3,
       "hotels": [
         {
@@ -1839,11 +1810,11 @@
       "id": "besancon",
       "name": "Besançon",
       "insee": "25056",
-      "wikidata": "Q37776",
+      "wikidata": null,
       "lat": 47.2602,
       "lon": 6.0123,
-      "population": 118489,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Classée ville d'Art et d'Histoire, la ville de Besançon possède un riche passé historique dont son patrimoine architectural est un témoin fort. Depuis la fondation d'un oppidum gaulois, la cité n'a cessé de se développer et de s'agrandir avant de devenir un centre culturel, militaire et économique de premier ordre. Tantôt germanique tantôt française, la capitale comtoise a gardé de nombreuses traces des différentes périodes de son histoire de l'Antiquité au XIXe siècle.\n\nAux origines, le site bénéficiant d’une protection naturelle, est favorable à l’installation humaine : le passage de chasseurs-cueilleurs remontant à 50 000 ans, durant la période du paléolithique moyen, a été attesté.\nLes fouilles menées au cours des derniers siècles ont permis de révéler des traces d'occupation du site dès le néolithique le long du Doubs, notamment au pied des collines de la Roche d'Or et de Rosemont…",
       "attractions": [
         "Cathédrale Saint-Jean",
@@ -1859,17 +1830,8 @@
           "year": 2008
         }
       ],
-      "monuments_historiques": [
-        "synagogue de Besançon",
-        "cathédrale Saint-Jean de Besançon",
-        "musée des Beaux-Arts et d'Archéologie de Besançon",
-        "citadelle de Besançon",
-        "observatoire de Besançon",
-        "porte Noire",
-        "basilique Saint-Ferjeux",
-        "hôtel de ville de Besançon"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Besançon",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 3,
       "hotels": [
         {
@@ -1955,25 +1917,16 @@
       "id": "blagnac",
       "name": "Blagnac",
       "insee": "31069",
-      "wikidata": "Q271068",
+      "wikidata": null,
       "lat": 43.641,
       "lon": 1.377,
-      "population": 27604,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le passé le plus ancien de Blagnac n’est connu que par l’archéologie ; celle-ci révèle la présence des hommes de la préhistoire, des Celtes et des Gallo-Romains. La tradition veut que saint Exupère, sixième évêque de Toulouse, ait choisi Blagnac comme lieu de repos, y soit mort et y ait été enseveli, vers 415. Au cours du VIe siècle, sa tombe est redécouverte et ses restes transportées à Saint-Sernin de Toulouse. C’est aux chanoines de cette même église que le comte de Toulouse attribue Blagnac en 1100. Le site aéronautique aménagé pour l’Airbus 380 en 2001 a été occupé dès le Paléolithique (bifaces, galets de Garonne travaillés), au Néolithique et à l’âge de bronze (amphores, puits), aux IIe et Ier siècles avant J.-C. (ferme gauloise).\n\nÀ la suite de la croisade des albigeois, Blagnac entre dans le domaine royal en 1270 puis est cédé par Philippe le Bel à Géraud Balène, chevalier…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "monastère de Blagnac",
-        "église Saint-Pierre de Blagnac",
-        "pont sur le Touch de Blagnac",
-        "oratoire de Saint-Exupère",
-        "ancienne école élémentaire",
-        "jardin du château de Maniban",
-        "Messe pour les âmes du Purgatoire",
-        "portrait de Jeanne Françoise Lussan"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Blagnac",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -2326,8 +2279,8 @@
         "Nausicaá - Centre national de la mer",
         "château de Boulogne-sur-Mer",
         "église Saint-Nicolas de Boulogne-sur-Mer",
-        "église Saint-Vincent-de-Paul de Boulogne-sur-Mer",
-        "temple protestant de Boulogne-sur-Mer"
+        "cimetière est de Boulogne",
+        "beffroi de Boulogne-sur-Mer"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Boulogne-sur-Mer",
       "hotel_count": 2,
@@ -2410,11 +2363,11 @@
         "monastère royal de Brou",
         "cocathédrale Notre-Dame-de-l'Annonciation de Bourg-en-Bresse",
         "hôtel de ville de Bourg-en-Bresse",
-        "maison du 30 rue de la République",
-        "hôtel de Bohan",
         "porte des Jacobins",
         "hôtel de la Teyssonnière",
-        "théâtre de Bourg-en-Bresse"
+        "maison du 30 rue de la République",
+        "hôtel de Bohan",
+        "monument aux morts de Bourg-en-Bresse"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Bourg-en-Bresse",
       "hotel_count": 2,
@@ -2485,11 +2438,11 @@
       "id": "bourges",
       "name": "Bourges",
       "insee": "18033",
-      "wikidata": "Q132404",
+      "wikidata": null,
       "lat": 47.078,
       "lon": 2.3983,
-      "population": 64186,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "L'emplacement est occupé dès le Néolithique. Un caveau, lié à une habitation, dans lequel ont été identifiés 46 individus différents a été ainsi retrouvé au nord de la commune entre Saint-Doulchard et Fussy. Ces ossements remontent à une période comprise entre - 6.000 ans et - 2.200 ans avant J.-C..\n\nAvant la période romaine, c'était la région du peuple gaulois des Bituriges Cubes, qui signifiait « les rois du monde ».\nDans l'Antiquité, le nom de la ville est attesté sous la forme Avaricum « le lieu sur l’Yèvre » (le nom celte étant *Avariko- qui se retrouve dans le nom de la rivière Yèvre, Avar).\nAu Ve siècle av. J.-C., le peuple gaulois des Bituriges Cubes développe une vaste agglomération proto-urbaine étendue sur plusieurs dizaines d’hectares et en contact étroit avec les Arvernes (Luern, Vercingétorix) et la Méditerranée (Marseille, Golasecca, Etrurie padane, etc.). La publication…",
       "attractions": [
         "Cathédrale Saint-Étienne",
@@ -2503,17 +2456,8 @@
           "year": 1992
         }
       ],
-      "monuments_historiques": [
-        "cathédrale Saint-Étienne de Bourges",
-        "palais Jacques-Cœur",
-        "horloge astronomique de Bourges",
-        "hôtel Cujas",
-        "hôtel des Échevins",
-        "hôtel Lallemant",
-        "hôtel-Dieu de Bourges",
-        "palais archiépiscopal de Bourges"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Bourges",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -2573,25 +2517,16 @@
       "id": "brest",
       "name": "Brest",
       "insee": "29019",
-      "wikidata": "Q12193",
+      "wikidata": null,
       "lat": 48.4085,
       "lon": -4.4996,
-      "population": 142346,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "À Brest, a été découverte un menhir datant du Néolithique.\n\nLa naissance de Brest correspond à la construction, sur le site du château actuel, d’un camp fortifié romain à la fin du IIIe siècle, qui serait peut-être le Gesocribate mentionné dans la Table de Peutinger, bien que d'autres sites soient proposés.\n\nLa ville de Brest dans ses limites de l'époque d'Henri II correspondait à la seule paroisse des Sept-Saints.\n\nEn 1593, Henri IV donne à Brest le titre de ville et en 1631, Richelieu fait de Brest, qui compte alors moins de 2 000 habitants, un port militaire.\n\nLa présence de la Royale, devenue Marine nationale, explique que très tôt, Brest a été un îlot de francophonie dans un monde bretonnant, comme en témoigne par exemple une enquête de 1902 : Brest est alors l'une des trois seules communes du Finistère, avec sa voisine Saint-Pierre-Quilbignon et Le Relecq-Kerhuon situé à quelques…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "château de Brest",
-        "Brest",
-        "phare du Portzic",
-        "La Consulaire",
-        "fort du Questel",
-        "conservatoire botanique national de Brest",
-        "base sous-marine de Brest",
-        "fort Montbarey"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Brest",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 3,
       "hotels": [
         {
@@ -2600,8 +2535,8 @@
           "brand": "ibis",
           "address": "13 Rue de Siam",
           "postcode": null,
-          "lat": 48.3848747,
-          "lon": -4.4928639,
+          "lat": 48.3848688,
+          "lon": -4.4928531,
           "phone": null,
           "website": "https://all.accor.com/hotel/1369/index.fr.shtml"
         },
@@ -2713,11 +2648,11 @@
       "id": "brive-la-gaillarde",
       "name": "Brive-la-Gaillarde",
       "insee": "19031",
-      "wikidata": "Q6393",
+      "wikidata": null,
       "lat": 45.145,
       "lon": 1.5144,
-      "population": 47095,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La vallée de Planchetorte, un site inscrit au sud de Brive, est un haut-lieu de la Préhistoire comparable au site des Eyzies ; aucune autre région triasique n'offre une concentration d'habitats préhistoriques aussi importante. Elle comprend entre autres la grotte de Font-Robert et la grotte de Font-Yves qui ont chacune donné leurs noms à deux types de pointe.\nD'autres grottes y ont été découvertes, comme la grotte Bouyssonie en 2005.\nLa grotte de Bassaler est l'un des 23 sites à burins du Raysse connus en 2011, dont 5 se trouvent dans la vallée ou alentours proches : le Raysse, les Morts, Pré-Aubert et Bouyssonie.\nLa grotte de Chanlat, découverte en 1924 par l'abbé Bardon a livré deux couches d'Aurignacien et des pierres gravées aurignaciennes types : ours gravé sur une face et mammouth sur l'autre, et « une plaquette de schiste présentant les traces de la silhouette d'un ours ou d'un…",
       "attractions": [
         "Collégiale Saint-Martin",
@@ -2728,17 +2663,8 @@
         "Château d'eau"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "château d'eau de Brive",
-        "collégiale Saint-Martin de Brive-la-Gaillarde",
-        "chapelle Saint-Libéral de Brive-la-Gaillarde",
-        "maison Cavaignac",
-        "maison dite Tour des Échevins",
-        "hôtel de ville de Brive-la-Gaillarde",
-        "maison Renaudie",
-        "maison Treilhard"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Brive-la-Gaillarde",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -3029,8 +2955,8 @@
         "musée de Cahors Henri-Martin",
         "hôtel de ville de Cahors",
         "amphithéâtre romain de Cahors",
-        "grenier du chapitre",
-        "lycée Gambetta"
+        "lycée Gambetta",
+        "hôtel de Roaldès"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Cahors",
       "hotel_count": 1,
@@ -3342,13 +3268,13 @@
       "attractions": [],
       "unesco_sites": [],
       "monuments_historiques": [
+        "château du Diable",
         "croix de Scouhel",
         "chapelle Notre-Dame-de-Trescoët",
         "chapelle Notre-Dame-de-Vérité",
         "dolmen de Nelhouët",
         "fontaine de Trescoët",
         "église Saint-Pierre de Caudan",
-        "château du Diable",
         "château de Bois-Joly"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Caudan",
@@ -3663,11 +3589,11 @@
         "cathédrale Saint-François-de-Sales",
         "château des ducs de Savoie",
         "Les Charmettes",
-        "église Notre-Dame de Chambéry",
-        "église Saint-Pierre de Lémenc",
-        "palais de justice de Chambéry",
-        "théâtre Charles-Dullin",
-        "château de Caramagne"
+        "château de Caramagne",
+        "fontaine des éléphants",
+        "musée savoisien",
+        "rotonde ferroviaire de Chambéry",
+        "église Notre-Dame de Chambéry"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Chambéry",
       "hotel_count": 2,
@@ -3700,20 +3626,16 @@
       "id": "champniers",
       "name": "Champniers",
       "insee": "16078",
-      "wikidata": "Q537122",
+      "wikidata": null,
       "lat": 45.7167,
       "lon": 0.2059,
-      "population": 5281,
-      "population_year": "2023",
-      "history_summary": "La commune a longtemps été connue pour la culture du safran bien avant le XIXe siècle. Il y avait même une foire du safran chaque 11 décembre.\nLes registres de l'état civil remontent à 1599.\nLa commune de Champniers, assez étendue, possédait un grand nombre de fiefs dont les plus importants étaient Argence, le Puy de Nelle, le Breuil et Vouillac.\nLe fief d'Argence appartenait aux Tison d'Argence, famille noble célèbre dans l'Angoumois qui fait remonter son origine au VIIIe siècle. Elle est éteinte et il ne reste rien de leur logis à Argence.\nLe château de Puy de Nelle dressait ses tours et ses créneaux au sommet de la colline qui domine au nord le bourg de Champniers. Il n'en reste absolument rien. Au XVIIIe siècle, il appartenait, ainsi que le logis de Vouillac et le château du Breuil dont il ne reste que quelques bâtiments de servitude, à la famille Arnaud de Viville, dont le dernier…",
+      "population": null,
+      "population_year": null,
+      "history_summary": "Champniers est un nom de lieu notamment porté en France par :",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Sainte-Eulalie de Champniers",
-        "Adoration des Mages",
-        "Christ en croix (crucifix) à Champniers"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Champniers_(Charente)",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -4236,19 +4158,16 @@
       "id": "chateaubernard",
       "name": "Châteaubernard",
       "insee": "16089",
-      "wikidata": "Q748701",
+      "wikidata": null,
       "lat": 45.6753,
       "lon": -0.3168,
-      "population": 3878,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Des vestiges de constructions gallo-romaines près du site de la Pierre levée avec des fossés comblés au IIe siècle montrent l'ancienneté de l'occupation.\nL'histoire de Châteaubernard croise une très ancienne famille noble dont le nom est Bernard. Originaire de la région, elle est mentionnée dès 1070, avec Jean Bernard, suivi par Jacques Bernard en 1100 dont le fils Jehan Michel 1er Bernard est seigneur de Chasteau Bernard. Né en 1126 à Angoulême et mort en 1205, il était écuyer en 1146 et prit les armes en 1147 avant son départ pour la deuxième croisade. Son fils Jehan 1er est également seigneur de Chasteau Bernard, il est né à Angoulême en 1161. Vient ensuite Jehan II Bernard qui est né en 1189 à Cognac. Son fils Jehan III Bernard né en 1234 à Angoulême participera à la septième croisade qui a lieu entre 1248 et 1254. Vient ensuite Jehan Michel II Bernard qui naît en 1249, il est lui…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "commanderie de Châteaubernard",
-        "relief à Châteaubernard"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Châteaubernard",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -4313,18 +4232,16 @@
       "id": "chatelaillon-plage",
       "name": "Châtelaillon-Plage",
       "insee": "17094",
-      "wikidata": "Q72234",
+      "wikidata": null,
       "lat": 46.0738,
       "lon": -1.0804,
-      "population": 6653,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Un cimetière, situé aux Bouchôleurs non loin du cimetière actuel, atteste d'une présence humaine à l'époque mérovingienne.\nDès le XIe siècle, voire le Xe siècle, se dressait, sur la pointe du Cornard aujourd'hui engloutie sous les flots, la forteresse de Castrum Allionis alors capitale de l'Aunis. C'était une forteresse du comte du Poitou (actif à Angoulins, et en Ré dès le Xe siècle ; l'église d'Angoulins dépend de l'abbaye St-Pierre de Bourgueil fondée en 990 par Emma de Blois fille du Tricheur et épouse du comte Guillaume Fièrebrace), confiée à la famille des Èble(s) et des Isembert. Il semble admis que le nom de Châtelaillon, Castrum Allionis, désigne un possesseur (seigneur, châtelain, viguier/vicaire ?) du nom d'Allio(n), Allionis, Alon : un ancêtre des Èble et Isembert ? Était-ce leur surnom, leur cognomen ? Ou est-ce le nom d'un propriétaire ou tenancier plus ancien ? Toujours…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "groupe d'objets à Châtelaillon-Plage"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Châtelaillon-Plage",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -4475,13 +4392,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "hôpital d'instruction des armées Percy",
+        "EHPAD Ferrari",
         "La Petite Bibliothèque ronde",
         "hôtel de ville de Clamart",
-        "EHPAD Ferrari",
+        "fondation Arp",
         "pierre aux Moines",
         "Orphelinat Saint Philippe",
-        "chapelle funéraire de Jules Hunebelle",
-        "église Saint-Pierre-Saint-Paul de Clamart"
+        "chapelle funéraire de Jules Hunebelle"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Clamart",
       "hotel_count": 2,
@@ -4535,9 +4452,9 @@
         "jardin botanique de la Charme",
         "statue de Vercingétorix",
         "hôtel Cote-Blatin",
-        "fontaine de la Pyramide",
-        "lycée Jeanne-d'Arc",
-        "menhir de Sainte-Anne"
+        "menhir de Sainte-Anne",
+        "maison d'Adam et Ève",
+        "sanctuaire de Trémonteix"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Clermont-Ferrand",
       "hotel_count": 6,
@@ -4674,25 +4591,16 @@
       "id": "cognac",
       "name": "Cognac",
       "insee": "16102",
-      "wikidata": "Q285",
+      "wikidata": null,
       "lat": 45.696,
       "lon": -0.3376,
-      "population": 18532,
-      "population_year": "2023",
-      "history_summary": "Le territoire de la commune est habité depuis le Paléolithique, de nombreuses preuves diffuses en attestent. Au Néolithique plusieurs communautés ont laissé leurs traces à Crouin, Saint-Martin et La Trache. Le dolmen de Séchebec est situé en pleine ville, dans la Cité du Dolmen.\n\nLes origines du nom de Cognac ne sont pas entièrement connues. Cependant, pour essayer de les comprendre voici un certain nombre de mentions de la ville sur des cartes dans le passé :\nUne mention de \"Commiaco\" vers 1075-1101 (Cart. égl. Ang.) ; de \"Conniaco\" vers 1080, de \"Cumniaco\" (Cart. St-J.-d'Ang.); \"Comprniacum\" 1270 (Cart. Barb.).\nEn fait, \"Conniacum\" viendrait du nom d'un domaine ayant appartenu dans l'antiquité à une famille nommée \"Connius\" (nom de famille latin dérivé du gaulois \"Connus\").\nIl pourrait aussi s'agir du site Condate sur l'ancienne voie romaine du chemin Boisné reliant Saintes à…",
+      "population": null,
+      "population_year": null,
+      "history_summary": "Cognac est un nom de lieu notamment porté  par :",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "château de Cognac",
-        "église Saint-Léger de Cognac",
-        "jardin public de Cognac",
-        "maison de la Lieutenance",
-        "dolmen de Séchebec",
-        "couvent des Récollets de Cognac",
-        "fontaine François Ier",
-        "hôtel Allenet"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Cognac_(Charente)",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -4778,7 +4686,7 @@
         "Koïfhus",
         "synagogue de Colmar",
         "maison des Têtes de Colmar",
-        "église Saint-Matthieu de Colmar"
+        "couvent des Dominicains de Colmar"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Colmar",
       "hotel_count": 3,
@@ -4965,18 +4873,16 @@
       "id": "courcelles-les-montbeliard",
       "name": "Courcelles-lès-Montbéliard",
       "insee": "25170",
-      "wikidata": "Q835899",
+      "wikidata": null,
       "lat": 47.496,
       "lon": 6.7851,
-      "population": 1370,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Courcelles est environnée de trouvailles préhistoriques et tout particulièrement celles de l'éperon barré de Chataillon en prolongement du Chênois, sur la commune de Bart.\nDans la zone du « Grand Champ », le long du canal, un cimetière du Moyen Âge contenant de sépultures mérovingiennes a été découvert. Cette nécropole est d'ailleurs à comparer avec celles voisines d'Arbouans, Audincourt, Bavans, Lougres, Présentvillers, Dampierre sur le Doubs, Colombier Fontaine, Colombier-Châtelot, Blussangeaux qui attestent une occupation humaine très dense dans cette région pour l'époque.\nLe premier document écrit, une bulle du pape Grégoire VIII, datant du 31 octobre 1187, évoque le village de Courcelles. Il y avait un officier seigneurial dans le village en 1317, chargé des intérêts du Comte de Montbéliard (voir la rubrique « Les souverains de Courcelles »).\nCourcelles comme les autres villages…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "espace Jean Touret"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Courcelles-lès-Montbéliard",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -5215,9 +5121,9 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "Trouville - Deauville",
+        "hippodrome de Deauville-La Touques",
         "villa Strassburger",
         "port de Deauville",
-        "hippodrome de Deauville-La Touques",
         "Normandy Barrière",
         "Les Franciscaines Deauville",
         "casino de Deauville",
@@ -5252,14 +5158,14 @@
       "attractions": [],
       "unesco_sites": [],
       "monuments_historiques": [
-        "château de Dieppe",
         "église Saint-Jacques de Dieppe",
-        "villa vénitienne",
-        "église du Sacré-Cœur de Janval",
-        "villa Perrotte",
-        "pont Colbert",
-        "maison Miffant",
-        "église Saint-Rémy de Dieppe"
+        "château de Dieppe",
+        "église Saint-Rémy de Dieppe",
+        "hôtel de l'Amirauté",
+        "porte de Dieppe",
+        "collège des Oratoriens de Dieppe",
+        "temple protestant de Dieppe",
+        "hôtel de la Vicomté"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Dieppe_(Seine-Maritime)",
       "hotel_count": 1,
@@ -5281,11 +5187,11 @@
       "id": "dijon",
       "name": "Dijon",
       "insee": "21231",
-      "wikidata": "Q7003",
+      "wikidata": null,
       "lat": 47.3319,
       "lon": 5.0322,
-      "population": 161830,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Il n'existe pas de véritables travaux de fouilles archéologiques concernant la ville de Dijon. Aucun document relatif à la période néolithique n'existe alors. Un silo dans l'actuel quartier des Grésilles, du mobilier de l'âge du Bronze près du quartier des Bourroches ont cependant été retrouvés. Quelques menus objets domestiques, un fragment d'assiette décoré d'ornements géométriques incisés de l'époque hallstatienne et une pince à épiler de l'époque de La Tène III, ont été mis au jour en plein centre-ville (rue du Tillot et rue du Château). Deux ouvrages compilent les découvertes antérieures au début du XXe siècle : le Recueil d'Espérandieu (1911) et les Inscriptions antiques de la Côte-d'Or de Pierre Lejay (1889).\nLe site des Lentillières a livré des traces d'habitat du néolithique ancien, dont une sépulture assimilée à celles du rubané moyen champenois. La vallée aurait en effet été…",
       "attractions": [
         "Cathédrale Saint-Bénigne",
@@ -5301,17 +5207,8 @@
           "year": 2015
         }
       ],
-      "monuments_historiques": [
-        "cathédrale Saint-Bénigne de Dijon",
-        "palais des ducs de Bourgogne",
-        "chartreuse de Champmol",
-        "puits de Moïse",
-        "église Notre-Dame de Dijon",
-        "tombeau de Philippe II de Bourgogne dit le Hardi",
-        "opéra de Dijon",
-        "église Saint-Michel"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Dijon",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -5342,11 +5239,11 @@
       "id": "dinan",
       "name": "Dinan",
       "insee": "22050",
-      "wikidata": "Q55665373",
+      "wikidata": null,
       "lat": 48.4471,
       "lon": -2.0533,
-      "population": 11003,
-      "population_year": "2015",
+      "population": null,
+      "population_year": null,
       "history_summary": "La région de Dinan est habitée depuis le Néolithique, comme en témoigne la présence d'un dolmen en ruines à la sortie de la ville en direction de Lanvallay.\nSa proximité avec la grande cité gallo-romaine de Corseul et le port gaulois puis gallo-romain de Taden permettent d'en déduire une occupation humaine à cette période.\nLe territoire de Dinan appartenait il y a plus de deux mille ans au peuple gaulois des Coriosolites. À l'époque gallo-romaine, il fait partie de la Gaule lyonnaise.\n\nL’histoire de Dinan est mieux connue à partir du XIe siècle, bien que le site eût été occupé depuis l'Antiquité. C’est à l’époque une bourgade dans laquelle s’implante un couvent bénédictin. En 1064, les Normands du duc Guillaume le Bâtard assiègent le château sur motte. Cet assaut figure sur la tapisserie de Bayeux.\n\nOrganisée autour des paroisses Saint-Malo et Saint-Sauveur, la moitié de Dinan est…",
       "attractions": [
         "Château de Dinan"
@@ -5429,25 +5326,16 @@
       "id": "dreux",
       "name": "Dreux",
       "insee": "28134",
-      "wikidata": "Q142410",
+      "wikidata": null,
       "lat": 48.7482,
       "lon": 1.3578,
-      "population": 31543,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La localité était la civitas de la tribu gauloise des Durocasses.\nOn doit l'abbaye Saint-Marcel-lès-Chalon, ainsi que celle de Saint-Bénigne de Dijon, à Gontran ainsi qu'à ses frères Chérebert et Childéric. Les princes francs faisaient surtout consister leurs devoirs de chrétiens dans la construction des églises et la dotation des couvents. Très vraisemblablement, la petite église du château de Dreux lui dut aussi son existence, mais il est difficile de préciser l'époque de sa construction. Quant au nom de son fondateur, un hymne rapporté par Dorat donnerait lieu de penser que c'est Childebert qui a commencé à la faire bâtir ou qui a contribué seulement à son achèvement et à son embellissement. Certains récits émettent l'hypothèse que ce serait Childebert Ier qui aurait fait construire cette église primitive pour honorer un jeune martyr, Conobre, mort dans un combat sanglant. Le nom de…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "chapelle royale de Dreux",
-        "église Saint-Pierre de Dreux",
-        "château de Dreux",
-        "beffroi de Dreux",
-        "hôtel de la Caisse d'épargne de Dreux",
-        "musée d'Art et d'Histoire de Dreux",
-        "sanatorium de Dreux",
-        "hôtel-Dieu de Dreux"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Dreux",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -5738,13 +5626,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "église Saint-Germain-l'Auxerrois de Fontenay-sous-Bois",
-        "groupe scolaire Édouard Vaillant",
-        "Saint Germain",
-        "Christ en croix",
-        "Saint Vincent",
-        "La Visitation",
-        "Évêque coupant la chevelure d'un homme agenouillé",
-        "plaque de commémoration de la donation faite par Marie Lefèbvre"
+        "monument aux morts de Fontenay-sous-Bois",
+        "ancienne mairie de Fontenay-sous-Bois",
+        "groupe scolaire Victor-Duruy",
+        "tombeau d'Hector Malot",
+        "monument aux morts de 1870 de Fontenay-sous-Bois",
+        "marché Roublot",
+        "salle des fêtes de Fontenay-sous-Bois"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Fontenay-sous-Bois",
       "hotel_count": 1,
@@ -5817,10 +5705,10 @@
         "domaine de Charance",
         "hôtel de ville de Gap",
         "chapelle du Saint-Cœur-de-Marie de Gap",
-        "manoir de Kapados",
-        "immeuble, 7 rue Cyprien-Chaix",
-        "cloche à Gap",
-        "Crucifixion"
+        "saint Maurice et saint Pancrace à Gap",
+        "croix de procession n°2 à Gap",
+        "croix de procession n°1 à Gap",
+        "pupitre d'autel à Gap"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Gap",
       "hotel_count": 1,
@@ -5852,13 +5740,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "pont d'Argenteuil",
+        "château de Gennevilliers",
         "ancienne gare de Gennevilliers",
         "centrale thermique du quai de Gennevilliers",
         "parc des Chanteraines",
         "pont d'Épinay",
         "pont de Saint-Ouen-les-Docks",
-        "église Sainte-Marie-Madeleine de Gennevilliers",
-        "lycée Galilée"
+        "église Sainte-Marie-Madeleine de Gennevilliers"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Gennevilliers",
       "hotel_count": 2,
@@ -6062,11 +5950,11 @@
         "palais des Sports Pierre Mendès France",
         "cathédrale Notre-Dame de Grenoble",
         "Bastille",
-        "palais du parlement du Dauphiné",
         "tour Perret",
         "bibliothèque municipale de Grenoble",
         "collégiale Saint-André de Grenoble",
-        "musée de l'Ancien Evêché"
+        "musée de l'Ancien Evêché",
+        "palais du parlement du Dauphiné"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Grenoble",
       "hotel_count": 3,
@@ -6182,11 +6070,11 @@
       "id": "gueret",
       "name": "Guéret",
       "insee": "23096",
-      "wikidata": "Q188511",
+      "wikidata": null,
       "lat": 46.1585,
       "lon": 1.8705,
-      "population": 12955,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "C'est sur le Puy-de-Gaudy, qui surplombe la commune de Guéret du haut de ses 651 m au sud-ouest, que l'oppidum protohistorique a été installé sur la commune de Sainte-Feyre limitrophe. Occupé jusqu'au moyen-âge, l'Oppidum du Puy de Gaudy à Sainte-Feyre est inscrit comme Monument Historique pour une part par arrêté du 3 août 1982 et pour une autre part classé par arrêté du 23 décembre 1982, sous la référence de la Base Mérimée : PA00100156.\n\nC'est au VIIe siècle que Lantarius (Lanterius, vers 670), comte de Limoges, persuade le moine Pardulphe (qui deviendra saint Pardoux) de rejoindre son domaine rural de Waractus. Pardulphe, jusqu'alors ermite réputé pour ses pouvoirs de thaumaturge, y devient abbé d'un monastère autour duquel un village se construit. L'ensemble est rasé par les Vikings au IXe siècle, mais une modeste cité y est reconstruite, donnant naissance à Guéret.\n\nEn 1514, la…",
       "attractions": [
         "Hôtel des Moneyroux",
@@ -6197,17 +6085,8 @@
         "Salle polyvalente"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "hôtel des Moneyroux",
-        "présidial de Guéret",
-        "petit théâtre de Guéret",
-        "maison Rocaille",
-        "Christ en croix à Guéret",
-        "groupe d'objets à Guéret",
-        "saint Jérôme",
-        "autel, 2 gradins d'autel, tabernacle à ailes et ses 6 statuettes (autel secondaire sud) à Guéret"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Guéret",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -6245,11 +6124,11 @@
       "monuments_historiques": [
         "basilique Notre-Dame de Marienthal de Haguenau",
         "église Saint-Georges de Haguenau",
+        "synagogue de Haguenau",
         "porte de Wissembourg",
         "théâtre municipal de Haguenau",
         "église Saint-Nicolas de Haguenau",
         "porte des Chevaliers",
-        "synagogue de Haguenau",
         "grenier Saint-Georges"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Haguenau",
@@ -6555,8 +6434,8 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "église Saint-Austremoine d'Issoire",
-        "château d'Hauterive",
         "pont suspendu sur l'Allier",
+        "château d'Hauterive",
         "hôtel Charrier",
         "hôtel Bohier",
         "maison Bartin",
@@ -6970,11 +6849,11 @@
       "id": "la-rochelle",
       "name": "La Rochelle",
       "insee": "17300",
-      "wikidata": "Q82185",
+      "wikidata": null,
       "lat": 46.162,
       "lon": -1.1765,
-      "population": 79851,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Une occupation (au sens archéologique du terme) gallo-romaine est attestée par des vestiges d'importants marais salants et de villas, puis des Alains venus de l’Est, enfin un village de pêcheurs au milieu de marécages, aboutissent au Xe à la fondation de la future capitale de l'Aunis. Le château fort au début du XIIe siècle par les seigneurs de Mauléon et de Rochefort. Guillaume X, duc d’Aquitaine, devient par fait d'armes seigneur de La Rochelle en 1130 ; il a fait de La Rochelle un port libre.\nL'ouverture du marché anglais à la suite des secondes noces d’Aliénor d'Aquitaine en 1152, la présence des Templiers et des Hospitaliers de l'ordre de Saint-Jean de Jérusalem, fait rapidement de cette petite ville le plus grand port sur l'Atlantique.\n\nLa charte communale est accordée par Henri II d'Angleterre en 1175 et en 1199, La Rochelle élit son premier maire, Guillaume de Montmirail.\nLa…",
       "attractions": [
         "Vieux-Port",
@@ -6985,17 +6864,8 @@
         "Musée des Automates et des Modèles Réduits"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Louis de La Rochelle",
-        "La Rochelle-Ville",
-        "château Vauclair",
-        "Vieux-Port de La Rochelle",
-        "musée des Beaux-Arts de La Rochelle",
-        "Grande-maison de Lhommée",
-        "temple protestant de La Rochelle",
-        "hôtel de ville de La Rochelle"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/La_Rochelle",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 4,
       "hotels": [
         {
@@ -7086,18 +6956,16 @@
       "id": "labege",
       "name": "Labège",
       "insee": "31254",
-      "wikidata": "Q1467149",
+      "wikidata": null,
       "lat": 43.5396,
       "lon": 1.5207,
-      "population": 4392,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "En 2001, des travaux de voirie réalisés entre l'Hers, l'ancienne voie romaine (D 24) et la route de Labège (D16) ont permis la découverte de morceaux d'amphores gallo-romaines utilisées pour le transport de vins. Ces vestiges témoignent de l'ancienne route commerciale reliant Toulouse à Narbonne en passant par Baziège, traversant ainsi le territoire de l'actuelle commune.\nMême au Moyen Âge, l'habitat est dispersé. Il existe une église, mais annexe de la paroisse de Belberaud, et dont les dîmes sont perçues par le chapitre de Saint-Étienne.\nAu XIVe siècle, une seigneurie de Labège existe dans des documents d'époque. Elle est achetée en 1360, avec celles de Drémil et d'Auzil, par le cardinal Hélie de Talleyrand-Périgord pour assurer des revenus au collège Saint-Front de Périgord (plus connu sous le nom de collège de Périgord) qu'il vient de fonder à Toulouse, collège qui en restera…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "pigeonnier de Labège"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Labège",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -7117,11 +6985,11 @@
       "id": "lannion",
       "name": "Lannion",
       "insee": "22113",
-      "wikidata": "Q207581",
+      "wikidata": null,
       "lat": 48.7454,
       "lon": -3.4697,
-      "population": 20315,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Les mégalithes nombreux dans la région, témoignent de son passé ancien, sans compter les silex, haches et pierres polies appartenant aux âges préhistoriques. Les rivières nombreuses et l'or alluvionnaire dans le Massif armoricain, expliquent la présence et la richesse du développement des populations préhistoriques. Près de Lannion, le tumulus de la Motta comporte des bijoux de métal précieux.\nEn avril 2014, des archéologues de l'Inrap ont effectué des fouilles sur le site de Kervouric, préalablement à la construction de logements. Celui-ci surplombe une vallée encaissée du Léguer. On a ainsi retrouvé la trace de trois grandes maisons de bois et de torchis ainsi que de nombreux vestiges (céramiques, bracelets, silex) du Néolithique, vieux de 7000 ans. Un premier site, daté de l'âge du Bronze, atteste une longue occupation humaine entre 1800 et 1200 ans avant notre ère. Il consiste en un…",
       "attractions": [
         "Vieux Lannion",
@@ -7132,17 +7000,8 @@
         "Dolmen de Crec'h Lia"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "chapelle Saint-Nicodème de Lannion",
-        "église Saint-Jean-du-Baly de Lannion",
-        "bornes de corvée de Lannion, rue du Faubourg-de-Buzulzo",
-        "couvent des Ursulines de Lannion",
-        "monastère Sainte-Anne de Lannion",
-        "maison, 1 rue des Chapeliers",
-        "maison, 3 rue des Chapeliers",
-        "immeuble, 5 rue Émile-Letaillandier"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Lannion",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -7180,9 +7039,9 @@
         "cathédrale Notre-Dame de Laon",
         "Laon",
         "abbaye Saint-Vincent de Laon",
-        "église Saint-Martin de Laon",
         "abbaye Saint-Jean de Laon",
         "commanderie de Laon",
+        "église Saint-Martin de Laon",
         "enceinte de Laon",
         "église Saint-Rémy-au-Velours"
       ],
@@ -7228,8 +7087,8 @@
         "basilique Notre-Dame d'Avesnières",
         "jardin de la Perrine",
         "viaduc de Laval",
-        "chapelle Notre-Dame à Pritz",
-        "collégiale Saint-Tugal de Laval"
+        "maison de Clermont",
+        "maison des Maires"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Laval_(Mayenne)",
       "hotel_count": 1,
@@ -7459,18 +7318,16 @@
       "id": "le-coudray",
       "name": "Le Coudray",
       "insee": "28110",
-      "wikidata": "Q1111032",
+      "wikidata": null,
       "lat": 48.4188,
       "lon": 1.5026,
-      "population": 4038,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "D'importants vestiges gallo-romains, aujourd'hui disparus, sont découverts au XIXe siècle.\nLa paroisse est mentionnée dès 1220. Elle relevait des comtes de Chartres, et possédait une maladrerie qui fut incendiée, ainsi que le village et l'église, par les troupes de Condé lors du siège de Chartres en 1568.\nUn séminaire y fut fondé en 1650 ; vendu comme bien national à la Révolution, il fut alors détruit.\nLe 18 août 1944, vers la fin de la Seconde Guerre mondiale, la ville est libérée par les alliés américains, qui réduisent les deux dernières poches de résistance allemande de la région de Chartres. Un odonyme local (rue du 18-Août) rappelle cet évènement.",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "séminaire des barbelés"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Le_Coudray",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -7607,19 +7464,19 @@
           "brand": "ibis",
           "address": "39 Boulevard Robert Jarry, 72000 Le Mans",
           "postcode": "72000",
-          "lat": 47.9960252,
-          "lon": 0.1933885,
+          "lat": 47.9960366,
+          "lon": 0.1934051,
           "phone": "+33 2 43 83 20 20",
           "website": "http://www.ibis.com"
         },
         {
-          "osm_id": "relation/12024034",
+          "osm_id": "way/885115324",
           "name": "Ibis Hôtel Le Mans gare Sud",
           "brand": "ibis",
           "address": "79 Boulevard Marie et Alexandre Oyon, 72100 Le Mans",
           "postcode": "72100",
-          "lat": 47.9947148,
-          "lon": 0.1914134,
+          "lat": 47.9947454,
+          "lon": 0.1914281,
           "phone": null,
           "website": null
         }
@@ -7769,11 +7626,11 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "château d'Ardelay",
+        "abbaye Notre-Dame de la Grainetière",
+        "moulins du Mont-des-Alouettes",
         "château de Boistissandeau",
         "église Notre-Dame-de-l'Immaculée-Conception du Petit-Bourg-des-Herbiers",
         "château de l'Étenduère",
-        "abbaye Notre-Dame de la Grainetière",
-        "moulins du Mont-des-Alouettes",
         "bains et lavoirs publics des Herbiers",
         "manoir du Bignon"
       ],
@@ -7807,9 +7664,9 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "statue du Christ-Roi",
+        "parc de Merlet",
         "retable aux Houches",
-        "cloche aux Houches",
-        "parc de Merlet"
+        "cloche aux Houches"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Les_Houches",
       "hotel_count": 1,
@@ -7953,9 +7810,9 @@
         "hôtel de ville de Levallois-Perret",
         "institut hospitalier franco-britannique",
         "pont ferroviaire d'Asnières",
+        "villa Chaptal",
         "pont de Levallois",
-        "temple protestant de la Petite Étoile",
-        "église Saint-Justin de Levallois-Perret"
+        "temple protestant de la Petite Étoile"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Levallois-Perret",
       "hotel_count": 1,
@@ -8223,9 +8080,9 @@
       "monuments_historiques": [
         "cathédrale Saint-Pierre de Lisieux",
         "basilique Sainte-Thérèse de Lisieux",
+        "jardin archéologique de l'hôpital de Lisieux",
         "église Saint-Jacques de Lisieux",
         "hôtel de ville de Lisieux",
-        "jardin archéologique de l'hôpital de Lisieux",
         "musée d'art et d'histoire de Lisieux",
         "palais épiscopal de Lisieux",
         "théâtre de Lisieux Normandie"
@@ -8284,22 +8141,16 @@
       "id": "longvic",
       "name": "Longvic",
       "insee": "21355",
-      "wikidata": "Q20321",
+      "wikidata": null,
       "lat": 47.2855,
       "lon": 5.0585,
-      "population": 8896,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Longvic est une commune française appartenant à Dijon Métropole située dans le département de la Côte-d'Or, en région Bourgogne-Franche-Comté. Ses habitants sont appelés les Longviciennes et les Longviciens. Sa population est de 8 896 habitants au recensement de 2023. Longvic tire son nom de longus vicus : c'est à Longvic que la grande voie romaine de Lyon à Trèves traversait l'Ouche, au niveau du Parc de la Colombière.",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "fort de Beauregard",
-        "château de Beauregard",
-        "saint Pierre et deux anges agenouillés à Longvic",
-        "chaire à prêcher à Longvic",
-        "église Saint-Pierre de Longvic"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Longvic",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -8547,7 +8398,7 @@
         "Missel de Thomas James",
         "Le Christ au Jardin des oliviers",
         "Le Miracle de saint Bonaventure",
-        "Fourvière Hôtel"
+        "horloge Charvet"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Lyon",
       "hotel_count": 9,
@@ -8806,18 +8657,16 @@
       "id": "marchaux-chaudefontaine",
       "name": "Marchaux-Chaudefontaine",
       "insee": "25368",
-      "wikidata": "Q47087228",
+      "wikidata": null,
       "lat": 47.3338,
       "lon": 6.1376,
-      "population": 1447,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "L'histoire de cette commune est celle des communes fusionnées.\nCréée le 1er janvier 2018 par un arrêté du préfet du Doubs du 4 décembre 2017, la commune regroupe les anciennes communes de Marchaux et Chaudefontaine.",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "mairie-lavoir de Marchaux"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Marchaux-Chaudefontaine",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -8837,27 +8686,18 @@
       "id": "marennes-hiers-brouage",
       "name": "Marennes-Hiers-Brouage",
       "insee": "17219",
-      "wikidata": "Q59618382",
+      "wikidata": null,
       "lat": 45.8328,
       "lon": -1.0702,
-      "population": 6163,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La commune naît de la fusion entre de Marennes et Hiers-Brouage qui est actée par un arrêté préfectoral du 27 novembre 2018.",
       "attractions": [
         "Cité fortifiée"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "château de La Gataudière",
-        "église Saint-Pierre-et-Saint-Paul de Marennes-Hiers-Brouage",
-        "église Saint-Pierre de Marennes",
-        "poudrières et casernes de Brouage",
-        "remparts de Brouage",
-        "maison de Richelieu",
-        "hôtel des Fermes",
-        "hôtel de Bonsonge"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Marennes-Hiers-Brouage",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -9244,25 +9084,16 @@
       "id": "mellac",
       "name": "Mellac",
       "insee": "29147",
-      "wikidata": "Q622478",
+      "wikidata": null,
       "lat": 47.8984,
       "lon": -3.5835,
-      "population": 3404,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La présence de plusieurs stèles gauloises, à Kervidanou, Kernault, Buzit, L'Isle, attestent d'une occupation humaine ancienne.\n\nMellac fut une paroisse de l'Armorique primitive englobant la paroisse Saint-Michel de Quimperlé, Baye, Lothéa et sa trève de Trélivalaire, Clohars-Carnoët et Moëlan ; elle s'étendait alors sur 14 000 hectares entre la Laïta, l'Isole et le Belon.\nÀ l'époque féodale, les terres de Mellac étaient pour la plupart du fief de la puissante seigneurie de Quimerc'h, dont le siège était situé à Bannalec. Celle-ci disposait du droit de haute, moyenne et basse justice et un gibet à quatre piliers se dressait sur le tertre de Roz-Glaz. Certains manoirs étaient du fief direct du duc, puis du roi.\nLes maisons nobles de Mellac étaient : en 1300 le manoir de Lenez, qui appartenait à Yves du Hautbois, qui possédait aussi celui du Buzuech (ou Buzit) ; en 1400 le Plessis, à…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "manoir de Kernault",
-        "calvaire de Mellac",
-        "église Saint-Pierre-aux-Liens de Mellac",
-        "tapisserie des Flandres à Mellac",
-        "tapisserie de Flandres à Mellac",
-        "tapisserie de Bruxelles à Mellac",
-        "boîte à lunule à Mellac",
-        "jardin du manoir de Kernault"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Mellac",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -9719,9 +9550,9 @@
         "La Perspective",
         "La Porte de Paris",
         "Meta",
-        "plaques photographiques (3000) à Montigny-le-Bretonneux",
-        "plaques photographiques (400 000) à Montigny-le-Bretonneux",
-        "plaques photographiques (4000) à Montigny-le-Bretonneux"
+        "tribune du stade de la Couldre",
+        "parc du château de la Coudre",
+        "parc du domaine du Manet"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Montigny-le-Bretonneux",
       "hotel_count": 1,
@@ -9861,10 +9692,10 @@
         "murs à pêches",
         "église Saint-Pierre-et-Saint-Paul de Montreuil",
         "hôtel de ville de Montreuil",
-        "bâtiment industriel Mozinor",
-        "Pianos Klein",
-        "église Saint-André du Bas-Montreuil",
-        "chapelle Saint-Charles des Ruffins"
+        "église Saint-Charles des Ruffins",
+        "place Jacques-Duclos",
+        "cimetière ancien de Montreuil",
+        "bâtiment industriel Mozinor"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Montreuil_(Seine-Saint-Denis)",
       "hotel_count": 2,
@@ -9946,28 +9777,19 @@
       "id": "montelimar",
       "name": "Montélimar",
       "insee": "26198",
-      "wikidata": "Q234270",
+      "wikidata": null,
       "lat": 44.5545,
       "lon": 4.7454,
-      "population": 40595,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La présence humaine à l'emplacement de Montélimar est très ancienne. Les premières traces sont un ensemble de silex taillés datant de 50 000 ans avant le présent (époque du moustérien)[réf. nécessaire].\nLe site de Gournier est occupé au mésolithique, à partir de 6000 av. J.-C.[réf. nécessaire].\nEn 2005-2006, des fouilles effectuées lors de travaux sur la zone 5 de Portes-de-Provence ont permis la découverte de foyers néolithiques à pierres chauffées datant du néolithique moyen chasséen.\nSite du Gournier : la civilisation chasséenne s'y développe à partir de 3600 ans av. J.-C.[réf. nécessaire].\nLe musée de Montélimar expose des objets de la préhistoire.\n\nMontélimar appartient au territoire du peuple celte des Ségovellaunes. La cité est positionnée sur les deux promontoires de la ville : l'oppidum de Géry, lieu de l'ancien confluent du Jabron et de Roubion, et sur l'extrémité de la côte…",
       "attractions": [
         "Château des Adhémar",
         "Maison dite de Diane de Poitiers"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "château des Adhémar",
-        "château de Serre-de-Parc",
-        "hôtel du Puy-Montbrun",
-        "maison dite de Diane de Poitiers",
-        "hôtel de Chabrillan",
-        "collégiale Sainte-Croix de Montélimar",
-        "galerie d'arcades",
-        "porte Saint-Martin à Montélimar"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Montélimar",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -9997,13 +9819,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "église Saint-Rémy de Montévrain",
+        "jardin de la maison Chanteclair",
         "dalle funéraire d'Anne, femme de Louis Vien, seigneur de Voulx, morte en 1521 à Montévrain",
         "dalle funéraire de Michel Parent, vicaire de Montevrain à Montévrain",
         "groupe d'objets à Montévrain",
         "fauteuil style Louis XV à Montévrain",
         "Vierge à l'Enfant",
-        "Sainte Anne",
-        "Saint Jean-l'Evangéliste"
+        "Sainte Anne"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Montévrain",
       "hotel_count": 2,
@@ -10413,10 +10235,10 @@
         "tours Aillaud",
         "cathédrale Sainte-Geneviève-et-Saint-Maurice de Nanterre",
         "hôtel de préfecture des Hauts-de-Seine",
-        "parc des Anciennes Mairies",
         "cimetière-parc du Mont-Valérien",
         "chapelle Saint-Joseph-des-Fontenelles de Nanterre",
-        "chapelle Sainte-Catherine-de-Sienne de Nanterre"
+        "chapelle Sainte-Catherine-de-Sienne de Nanterre",
+        "église Sainte-Marie-des-Fontenelles de Nanterre"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Nanterre",
       "hotel_count": 1,
@@ -10599,10 +10421,10 @@
         "château de Nemours",
         "hôtel de ville de Nemours",
         "église Saint-Jean-Baptiste de Nemours",
-        "Grand-Pont de Nemours",
         "maison des Receveurs du Canal",
-        "immeuble, 7 rue du Château",
-        "orgue de tribune (Nemours, Seine-et-Marne, France)"
+        "Grand-Pont de Nemours",
+        "orgue de tribune (Nemours, Seine-et-Marne, France)",
+        "Vierge de Pitié"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Nemours",
       "hotel_count": 1,
@@ -10718,9 +10540,9 @@
         "observatoire de Nice",
         "hôtel Negresco",
         "cathédrale Sainte-Réparate de Nice",
-        "musée Marc-Chagall",
-        "musée des Beaux-Arts Jules Chéret",
         "cathédrale Saint-Nicolas",
+        "musée des Beaux-Arts Jules Chéret",
+        "musée Marc-Chagall",
         "église Sainte-Jeanne-d'Arc de Nice",
         "opéra de Nice"
       ],
@@ -10815,13 +10637,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "donjon de Niort",
-        "église Notre-Dame de Niort",
         "hôtel de ville de Niort",
+        "église Notre-Dame de Niort",
+        "église Saint-Hilaire de Niort",
+        "église Saint-André de Niort",
         "hôtel de préfecture des Deux-Sèvres",
         "halles de Niort",
-        "ancien hôtel de ville de Niort",
-        "église Sainte-Pezenne de Niort",
-        "église Saint-Étienne de Niort"
+        "ancien hôtel de ville de Niort"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Niort",
       "hotel_count": 2,
@@ -10912,8 +10734,8 @@
         "croix de cimetière de Noisy-le-Grand",
         "chapelle Notre-Dame-des-Sans-Logis-et-de-Tout-le-Monde",
         "domaine de Villeflix",
-        "école supérieure d'ingénieurs en électrotechnique et électronique (ESIEE)",
-        "dalle funéraire de Frère François Ducray à Noisy-le-Grand"
+        "dalle funéraire de Frère François Ducray à Noisy-le-Grand",
+        "L'Adoration des bergers"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Noisy-le-Grand",
       "hotel_count": 1,
@@ -10935,25 +10757,16 @@
       "id": "nuits-saint-georges",
       "name": "Nuits-Saint-Georges",
       "insee": "21464",
-      "wikidata": "Q16622",
+      "wikidata": null,
       "lat": 47.1518,
       "lon": 4.9414,
-      "population": 5235,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Les premières traces de l'homme dans la commune datent du Magdalénien au lieu-dit le Trou-léger.\nAu lieu-dit les Bolards, situé au sud-est de Nuits-Saint-Georges, a été retrouvée une ville romaine. Ce site, localisé à proximité de nombreuses voies de passage, est connu depuis le XVIIe siècle ; dès 1836, des travaux d'aménagement ont permis de révéler un vaste ensemble de mobilier funéraire. Des amateurs d'antiquités et propriétaires de terrains locaux ont ensuite à leur tour entrepris de fouiller le site au cours de la première moitié du XXe siècle. Ils ont été suivis à partir de 1963 par les équipes d'Ernest Planson, puis celles de Colette Pommeret et René Goguey, et par le travail de Roland Martin, d'Emile Thevenot et de Paul Lebel.\nLes différentes fouilles réalisées ont notamment permis de mettre au jour un forum, un sanctuaire monumental construit au cours de la première moitié du…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-Symphorien de Nuits-Saint-Georges",
-        "Les Bolards",
-        "beffroi de Nuits-Saint-Georges",
-        "château d'Entre-Deux-Monts",
-        "hospices de Nuits-Saint-Georges",
-        "hôtel particulier",
-        "orgue de tribune de l'église Saint-Symphorien de Nuits-Saint-Georges",
-        "groupe d'objets à Nuits-Saint-Georges"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Nuits-Saint-Georges",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -10973,11 +10786,11 @@
       "id": "nimes",
       "name": "Nîmes",
       "insee": "30189",
-      "wikidata": "Q42807",
+      "wikidata": null,
       "lat": 43.8322,
       "lon": 4.3429,
-      "population": 151839,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Strabon et Pline rapportent qu’une peuplade celte se serait établie dans la région et aurait fondé, sur le territoire de la ville de Nîmes, l’antique capitale des Volques Arécomiques. Cette dernière devint maîtresse de vingt-quatre bourgs considérables. Durant l'âge du fer (VIIIe – IIe siècles av. J.-C.), sous le possible toponyme de Namausikabo, se constitue l'un des principaux oppida de la Celtique méditerranéenne.\nÀ Nîmes, les Volques Arécomiques s'installent près de la source de la Fontaine. Là, au pied du mont Cavalier, un sanctuaire se crée et la source est divinisée. C'est à cette époque qu'est notamment édifiée la tour Magne, au sommet du mont Cavalier, qui sera plus tard intégrée à l'enceinte romaine.\n\nLa victoire remportée sur les Arvernes par Cnaeus Domitius Ahenobarbus et Quintus Fabius Maximus, en 121 av. J.-C., décida du sort de la ville. En effet, l’inquiétude que leur…",
       "attractions": [
         "Arènes de Nîmes",
@@ -10988,17 +10801,8 @@
         "Jardins de la fontaine"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "maison carrée",
-        "arènes de Nîmes",
-        "Nîmes-Centre",
-        "temple de Diane",
-        "cathédrale Notre-Dame-et-Saint-Castor de Nîmes",
-        "tour Magne",
-        "jardins de la Fontaine",
-        "castellum divisorium"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Nîmes",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -11453,8 +11257,8 @@
       "monuments_historiques": [
         "Pantin",
         "centre national de la danse",
-        "grands moulins de Pantin",
         "hôtel de ville de Pantin",
+        "grands moulins de Pantin",
         "cité des Courtillières",
         "église Saint-Germain de Pantin",
         "piscine Alice-Milliat de Pantin",
@@ -12095,7 +11899,7 @@
           "postcode": "75015",
           "lat": 48.8358834,
           "lon": 2.2949664,
-          "phone": "01 48 28 63 14",
+          "phone": "+33 1 48 28 63 14",
           "website": "https://all.accor.com/hotel/3267/index.en.shtml"
         },
         {
@@ -12293,19 +12097,16 @@
       "id": "perrigny-les-dijon",
       "name": "Perrigny-lès-Dijon",
       "insee": "21481",
-      "wikidata": "Q20323",
+      "wikidata": null,
       "lat": 47.2556,
       "lon": 5.0197,
-      "population": 2385,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La prospection aérienne a permis d’identifier plusieurs zones du territoire de Perrigny ayant été occupées durant la protohistoire. On distingue ainsi sur certains sites des traces d’enceintes ou d’enclos parfois accompagnées par la marque de fossés ou de tranchées. On peut également repérer l’emplacement de trous de poteaux ou de petites fosses.\nÀ l'époque de la Gaule préromaine, Perrigny est situé à l'extrême sud du territoire des Lingons, en limite de ceux des Séquanes et des Éduens. Positionné sur la frange occidentale de la plaine dijonnaise, il se trouve à proximité d’une antique voie de communication longeant l’axe nord-sud de la côte ainsi qu’au débouché d’une combe orientée est-ouest permettant l’accès au mont Afrique et à la vallée de l’Ouche (en direction du peuple des Mandubiens). Excepté les traces protohistoriques détectées par archéologie aérienne, on n’a cependant pas…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-André de Perrigny-lès-Dijon",
-        "saint André"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Perrigny-lès-Dijon",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -12334,14 +12135,14 @@
       "attractions": [],
       "unesco_sites": [],
       "monuments_historiques": [
-        "église Saint-Nicolas de Pertuis",
-        "église des Carmes de Pertuis",
         "maison de la Reine-Jeanne",
         "remparts de Pertuis",
-        "donjon de Pertuis",
-        "hôtel de la Charité",
+        "église Saint-Nicolas de Pertuis",
+        "église des Carmes de Pertuis",
         "château-Vieux de Villelaure",
-        "orgue de tribune à Pertuis"
+        "orgue de tribune à Pertuis",
+        "groupe d'objets à Pertuis",
+        "plaque commémorative à Pertuis"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Pertuis_(Vaucluse)",
       "hotel_count": 1,
@@ -12430,22 +12231,16 @@
       "id": "ploumagoar",
       "name": "Ploumagoar",
       "insee": "22225",
-      "wikidata": "Q1021304",
+      "wikidata": null,
       "lat": 48.5295,
       "lon": -3.1096,
-      "population": 5414,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La voie romaine allant jusqu'à Vorguim, passe sur une partie de la commune de Ploumagoar.\n\nÀ la chute de l'Empire romain, les Brittons commencent leurs mouvements de migration. Fuyant les Pictes et les Saxons, ils traversent la Manche et viennent s'installer en Armorique.\nLe commerce, favorisé par l'emploi d'une langue similaire des deux côtés de la Manche, y était florissant. Les Bretons arrivent donc sur les terres de Ploumagoar en remontant très certainement le Trieux, et en cherchant un endroit élevé pour pouvoir se défendre, ils découvrent les vestiges d'une citadelle romaine et un habitat dispersé toujours occupé, les populations indigène armoricaines se mélangèrent alors, petit à petit, avec les brittons d'origine. C'est à ce moment que Plouvagor renaît pour la seconde fois et devient le bourg que l'on connaît aujourd'hui.\nDes paroisses commençant par Plou avec des variantes Plu…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-Pierre de Ploumagoar",
-        "manoir de Locmaria",
-        "Christ en croix",
-        "fonts baptismaux à Ploumagoar",
-        "chapelle Sainte-Brigitte de Ploumagoar"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Ploumagoar",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -12465,25 +12260,16 @@
       "id": "plerin",
       "name": "Plérin",
       "insee": "22187",
-      "wikidata": "Q214598",
+      "wikidata": null,
       "lat": 48.5467,
       "lon": -2.7818,
-      "population": 14425,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le site est fréquenté depuis le Néolithique. Un bâtiment gallo-romain fut exhumé près du centre Hélio-marin, il y eut une forte présence romaine dans le secteur de Saint-Brieuc : en effet, dès 1852, des archéologues découvrent une villa romaine sous deux maisons édifiées près de la plage. La ville était reliée à une voie romaine qui allait jusqu'à Gouarec. Les élites gauloises, puis citoyens romains, de la ville ont construit des lieux de villégiature dotés d'un espace balnéaire privé, ils étaient près de la capitale qui était Corseul. Sous le mur du centre Hélio-Marin, les ruines sont celles d'un bâtiment annexe à une villa ; une grange, ou une écurie, un lieu de stockage des ressources maritimes. Ce bâtiment fut construit entre le Ier et le IIIe siècle.\nEn 1989 a été repérée par un archéologue, à partir une vue aérienne, une pêcherie située sur la plage de Tournemine au niveau de la…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "viaduc de Grognet",
-        "viaduc de Tosse-Montagne",
-        "viaduc du Parfond du Gouët",
-        "croix mérovingienne de Plérin",
-        "four à boulets de la Pointe du Roselier",
-        "saint Sébastien et saint Roch",
-        "2 chandeliers à Plérin",
-        "groupe d'objets à Plérin"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Plérin",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -12672,28 +12458,19 @@
       "id": "pontarlier",
       "name": "Pontarlier",
       "insee": "25462",
-      "wikidata": "Q214540",
+      "wikidata": null,
       "lat": 46.9167,
       "lon": 6.3796,
-      "population": 18067,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Dès l'Antiquité, la cluse de Joux, située à 5 km de la ville, est connue comme le lieu de passage principal pour traverser le massif du Jura. Aux premiers siècles de notre ère, le futur site de Pontarlier se situe sur le territoire des Séquanes et se dénomme Ariolica.\n\nAu centre du pagus Warasch, soumis à l'autorité militaire burgonde au cours du Ve siècle, Ariolica ou la Pontarlier antique s'impose en centre commercial et marchand, la ville est placée sur un axe d'échanges déterminant pour relier l'Italie au sud et la gaule séquanaise au nord en passant par les Alpes et le Jura. Cet espace convoité, lieu de passage stratégique est gardé puis administré par les Burgondes chrétiens installés en Sapaudia, bien avant que leurs rois n'investissent Lugdumum et fondent un grand royaume en descendant le Rhône et en remontant la Saône. En 524, le royaume burgonde en sursis, certes réduit et…",
       "attractions": [
         "Musée de la ville",
         "Distillerie Pierre Guy"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "porte Saint-Pierre de Pontarlier",
-        "église Saint-Bénigne de Pontarlier",
-        "chapelle des Annonciades de Pontarlier",
-        "château de Sandon",
-        "chapelle Notre-Dame-de-l'Espérance de Pontarlier",
-        "construction en avant de l'église Saint-Bénigne de Pontarlier",
-        "immeuble, 21 rue Gambetta",
-        "immeuble, 2 rue Montrieux"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Pontarlier",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -12861,11 +12638,11 @@
       "id": "porto-vecchio",
       "name": "Porto-Vecchio",
       "insee": "2A247",
-      "wikidata": "Q241567",
+      "wikidata": null,
       "lat": 41.5849,
       "lon": 9.2732,
-      "population": 11198,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "C'est le siège principal de la civilisation dite torréenne (IIIe et IIe millénaires av. J.-C.) dont subsistent à Porto-Vecchio les principaux vestiges, au lieu-dit éponyme, Torre.\nLe port actuel est sans doute fondé ou repris par les Grecs de Syracuse au VIe siècle av. J.-C. et se situe à l'emplacement du « Portus Syracusanus » romain.\n\nLa région, pourtant fertile, est désertée au haut Moyen Âge en raison de la malaria qui l'infeste ainsi que des persécutions des colons génois installés dans la cité de Bonifacio.\nDu XIIIe au XVIe siècle, les seigneurs de la Rocca conservent cette contrée sous leur autorité, et les populations autochtones résidant à la montagne continuent à y mener leur bétail durant l'hiver.\n\nAu début du XVIe siècle, Agostino Giustiniani évêque de Nebbio, a écrit :\n\n« [...] nous trouvons la piève de Carbini, la seule du Delà des Monts qui soit soumise à la juridiction…",
       "attractions": [
         "Plage de Cala Rossa",
@@ -12876,14 +12653,8 @@
         "Plage de Pinarello"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "phare de la Chiappa",
-        "Embouchure du Stabiacciu",
-        "moulin de Guardienna",
-        "Crucifixion",
-        "Vierge à l'Enfant et saint François"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Porto-Vecchio",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -13027,11 +12798,11 @@
       "id": "perigueux",
       "name": "Périgueux",
       "insee": "24322",
-      "wikidata": "Q6588",
+      "wikidata": null,
       "lat": 45.1939,
       "lon": 0.7105,
-      "population": 29055,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Vers 200 av. J.-C., « les Pétrocoriens habitaient la région située entre la Dordogne et la Vézère », selon Venceslas Kruta. Ils s'installent pendant cette période sur les hauteurs en rive gauche de l'Isle et créent, sur l'actuel territoire de Coulounieix-Chamiers, un camp fortifié à la Boissière, également connu sous le nom de « camp de César à la Curade ». Les Pétrocores étaient en Gaule et non en Aquitaine, car avant la conquête romaine, ces deux territoires étaient séparés par la rivière Garumna, comme l'a écrit Jules César.\nEn 52 av. J.-C., ils fournissent à Vercingétorix environ 5 000 guerriers, pour l'aider à affronter les légions romaines de Jules César.\nEn 27 av. J.-C., lors de l’organisation administrative de la Gaule effectuée par Auguste, Périgueux est placée dans la province aquitaine. Le camp de la Boissière est abandonné et la Vesunna gallo-romaine, future Périgueux, est…",
       "attractions": [
         "Cathédrale Saint-Front",
@@ -13042,17 +12813,8 @@
         "Amphithéâtre"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Front",
-        "musée Vesunna",
-        "musée d'art et d'archéologie du Périgord",
-        "tour de Vésone",
-        "église Saint-Étienne-de-la-Cité",
-        "palais de justice de Périgueux",
-        "Eschif",
-        "hôtel de préfecture de la Dordogne"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Périgueux",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -13121,11 +12883,11 @@
       "id": "quimper",
       "name": "Quimper",
       "insee": "29232",
-      "wikidata": "Q342",
+      "wikidata": null,
       "lat": 47.9982,
       "lon": -4.0972,
-      "population": 64385,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Il existe peu de traces d'occupation du site de Quimper au néolithique.\n\nL'agglomération artisanale de Kergolvez à Quimper est installée chez les Osismes et l'oppidum de Moulay, qui bénéficie probablement du statut de chef-lieu de territoire des Aulerques Diablintes.\n\nLa découverte en 2003 d'une agglomération gauloise d'une surface estimée de plus de dix hectares à cheval sur le Steïr au Nord, près du village de Kergolvez, a apporté la confirmation d'un peuplement important de la zone dès avant la conquête romaine, puisque les datations vont du IIe siècle av. J.-C. ou du Ier siècle av. J.-C. à un abandon daté de -30.\nUne agglomération gallo-romaine (Civitas Aquilonia) d'une quinzaine d'hectares a été repérée dans le quartier de Locmaria. Elle fut fondée sous le règne de l'empereur Auguste et fut surtout florissante aux deux premiers siècles de notre ère. Elle comportait un forum et des…",
       "attractions": [
         "Cathédrale Saint-Corentin",
@@ -13136,17 +12898,8 @@
         "Chapelle Notre-Dame de Kerdévot"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Corentin de Quimper",
-        "château de Lanniron",
-        "maison des Cariatides",
-        "musée départemental breton",
-        "chapelle de Ti Mamm Doué",
-        "remparts de Quimper",
-        "théâtre Max-Jacob",
-        "église Saint-Alor d'Ergué-Armel"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Quimper",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 2,
       "hotels": [
         {
@@ -13399,10 +13152,10 @@
         "basilique Saint-Amable de Riom",
         "fontaine Desaix",
         "fontaine du Crapaud",
-        "hôtel Guimoneau",
-        "hôtel du Jouhannel de Jenzat",
-        "hôtel de ville de Riom",
-        "maison des Consuls"
+        "Sainte-Chapelle de Riom",
+        "centre de détention de Riom",
+        "maison d'Antoine Pandier",
+        "musée des arts et traditions populaires de Riom"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Riom",
       "hotel_count": 1,
@@ -13478,7 +13231,7 @@
         "chapelle Saint-Nicolas-du-Port de Roanne",
         "lycée Jean-Puy",
         "immeuble, 14 rue Beaulieu",
-        "villa Dugelay"
+        "cloche à Roanne"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Roanne",
       "hotel_count": 1,
@@ -13500,25 +13253,23 @@
       "id": "rochefort",
       "name": "Rochefort",
       "insee": "17299",
-      "wikidata": "Q207587",
+      "wikidata": null,
       "lat": 45.9455,
       "lon": -0.9745,
-      "population": 23460,
-      "population_year": "2023",
-      "history_summary": "Le nom de Rochefort est d'abord mentionné avec celui de ses seigneurs comme Hugo dominus Rocafortis (ou aussi S. Hugonis de Rocaforte) qui figure bien après sa mort sur une notice de 1096 accompagnant une charte de donation faite par Guillaume le Troubadour, duc d'Aquitaine, à l'abbaye de  Saint-Jean-d'Angély. À partir du milieu du XIIIe siècle, les textes plus nombreux et écrits en français mentionnent simplement le nom de Rochefort, attesté en 1250.\nDès cette époque, ce nom étant courant, il fut décidé de préciser la position géographique du château placé sur un rocher fortifié au bord de la Charente dont il surveillait le trafic, et le nom du site s'écrivit alors Rochefort-sur-Charente.\nPar la suite, la « ville nouvelle » du  XVIIe siècle fut transcrite plus simplement sous le nom de Rochefort, la création de l'Arsenal donnant une notoriété suffisante pour rendre désormais inutile la…",
-      "attractions": [],
-      "unesco_sites": [],
-      "monuments_historiques": [
-        "pont transbordeur de Rochefort",
-        "Rochefort",
-        "Corderie royale",
-        "hôpital de la Marine de Rochefort",
-        "Maison de Pierre Loti à Rochefort",
-        "arsenal de Rochefort",
-        "fontaine de la place Colbert",
-        "hôtel de Cheusses"
+      "population": null,
+      "population_year": null,
+      "history_summary": "Rochefort est un toponyme mais aussi un patronyme ou encore un nom propre qui peut désigner :",
+      "attractions": [
+        "La corderie royale",
+        "Centre International de la Mer",
+        "Musée national de la Marine de Rochefort",
+        "l'Hermione",
+        "L'École de médecine navale de Rochefort",
+        "Conservatoire du Bégonia"
       ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Rochefort_(Charente-Maritime)",
+      "unesco_sites": [],
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -13708,25 +13459,16 @@
       "id": "roscoff",
       "name": "Roscoff",
       "insee": "29239",
-      "wikidata": "Q245297",
+      "wikidata": null,
       "lat": 48.7135,
       "lon": -3.9866,
-      "population": 3334,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le réchauffement climatique, qui a commencé à l'épipaléolithique en achevant de transformer la vallée de la Manche en mer et s'est poursuivi après le boréal jusqu'à le phase atlantique, voit en Bretagne l'homme de Téviec se sédentariser vers - 7000 autour de sites de « pieds rouges » (récolteurs de coquillages sur l'estran), en particulier celui de la baie de Pemprat, au sud de Roscoff, qui, à défaut d'ossements, conserve un kokkenmodding semblable à ceux de la culture d'Ertebølle.\nDes traces mégalithiques subsistent faiblement : le dolmen de Kerfissiec, le lech de Reuniou… La triple allée couverte de Keravel a été dynamitée par le propriétaire du terrain en 1942. La pointe de Bloscon a vraisemblablement été vers - 4 500 un tumulus tel celui de Barnenez, candidat à la place de plus vieux monument du monde, avant d'être réutilisé comme fort. Comme dans tout le pourtour de la baie de…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "station biologique de Roscoff",
-        "Roscoff",
-        "phare de Roscoff",
-        "église Notre-Dame de Croaz Batz",
-        "fonts baptismaux de l'église Notre-Dame de Croaz-Batz et leur baldaquin",
-        "maison dite de Marie Stuart, 25 rue Amiral-Réveillère",
-        "maison, 9 rue Amiral-Réveillère",
-        "demeure du passage Louis-Noir"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Roscoff",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -13765,11 +13507,11 @@
         "cathédrale Notre-Dame de Rouen",
         "abbatiale de Saint-Ouen de Rouen",
         "Rouen-Rive-Droite",
-        "église Saint-Maclou de Rouen",
         "Gros-Horloge",
+        "église Saint-Maclou de Rouen",
         "château de Rouen",
         "église Sainte-Jeanne-d'Arc de Rouen",
-        "Rouen-Orléans"
+        "jardin des plantes de Rouen"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Rouen",
       "hotel_count": 6,
@@ -13924,11 +13666,11 @@
       "id": "saint-brieuc",
       "name": "Saint-Brieuc",
       "insee": "22278",
-      "wikidata": "Q29234",
+      "wikidata": null,
       "lat": 48.5108,
       "lon": -2.7657,
-      "population": 44364,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le territoire de la commune est occupé depuis le Néolithique. On y a découvert plusieurs souterrains du second âge du fer (en 1850 au Rocher Martin, en 1900 au Tertre Aubé). Les souterrains ont livré divers tessons de poteries. Celui du Tertre Aubé (ou Aubert) qui domine le Légué et le bassin à flot, disposerait d'une galerie souterraine d'un peu plus de 5 mètres de long située au fond d'un puits.\nSur le site de la tour de Cesson, ont été trouvés en 1832 et 1847 des tuiles à rebord, des fragments d'armes, du ciment et des monnaies romaines (Gallien, Claude II, Tétricus et Valérien). Au nord de la tour, vers l'extrémité de la pointe, une vaste enceinte trapézoïdale détruite de 420 mètres, renforcée par un second retranchement a été interprétée comme romaine. Le site de la tour n'a jamais été fouillé intégralement, malgré son évident intérêt archéologique et historique.\nD'autres sites…",
       "attractions": [
         "Cathédrale Saint-Étienne",
@@ -13939,17 +13681,8 @@
         "Fontaine de Saint-Brieuc"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Étienne de Saint-Brieuc",
-        "viaduc de Douvenant",
-        "église Saint-Michel de Saint-Brieuc",
-        "gare de Saint-Brieuc-Centrale",
-        "pont des Courses",
-        "viaduc de Souzain",
-        "viaduc de Toupin",
-        "hôtel des Ducs de Bretagne"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Saint-Brieuc",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -14134,8 +13867,8 @@
       "monuments_historiques": [
         "cathédrale Saint-Dié de Saint-Dié-des-Vosges",
         "manufacture Claude-et-Duval",
-        "camp celtique de la Bure",
         "église Notre-Dame de Saint-Dié-des-Vosges",
+        "camp celtique de la Bure",
         "nécropole nationale des Tiges",
         "château de Saint-Dié-des-Vosges",
         "cure de Saint-Dié-des-Vosges",
@@ -14690,11 +14423,11 @@
       "id": "saint-paul-trois-chateaux",
       "name": "Saint-Paul-Trois-Châteaux",
       "insee": "26324",
-      "wikidata": "Q243883",
+      "wikidata": null,
       "lat": 44.3489,
       "lon": 4.7617,
-      "population": 8981,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Des traces d'habitats sont présentes dans la commune dès le Néolithique : site des Moulins (environ quatre hectares au sud-ouest de la ville actuelle)[source insuffisante].\n\nDe cette période date une gravure pariétale représentant un symbole solaire.\nLe peuple celto-ligure[réf. nécessaire] des Tricastini habitaient entre le Rhône et les Préalpes.\nIls sont cités par Tite-Live à propos des invasions gauloises en Italie et dans sa narration du passage des Alpes par Hannibal. Silius Italicus reprend le texte de Tite-Live.\nLe territoire des Tricastini correspond au Tricastin d'aujourd'hui. Ce peuple est peut-être une tribu des Voconces.\n\nAugusta tricastinorum, nouvelle capitale du peuple gaulois des Tricastini, est fondée aux alentours du Ier siècle. Elle couvrait plus de 42 hectares et était l'une des cités les plus importantes de la Gaule narbonnaise[source insuffisante].\nNombreux vestiges…",
       "attractions": [
         "Maison de la Truffe et du Tricastin",
@@ -14702,17 +14435,8 @@
         "Musée d'archéologie Tricastine"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Notre-Dame de Saint-Paul-Trois-Châteaux",
-        "hôtel de Castellane",
-        "maison, monseigneur-Sibourg",
-        "porte Notre-Dame",
-        "hôtel Payan",
-        "hôtel de Bimard",
-        "îlot de la Tour Juiverie",
-        "orgue de tribune de la cathédrale Notre-Dame de Saint-Paul-Trois-Châteaux"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Saint-Paul-Trois-Châteaux",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -14785,14 +14509,14 @@
       "attractions": [],
       "unesco_sites": [],
       "monuments_historiques": [
-        "autel à Saint-Quentin-sur-le-Homme",
-        "groupe d'objets à Saint-Quentin-sur-le-Homme",
-        "Vierge à l'Enfant",
         "Le Rosaire",
         "retable de l'autel du Rosaire à Saint-Quentin-sur-le-Homme",
         "Scènes de la vie de la Vierge",
         "tour eucharistique à Saint-Quentin-sur-le-Homme",
-        "baie du mont Saint-Michel"
+        "baie du mont Saint-Michel",
+        "autel à Saint-Quentin-sur-le-Homme",
+        "groupe d'objets à Saint-Quentin-sur-le-Homme",
+        "Vierge à l'Enfant"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Saint-Quentin-sur-le-Homme",
       "hotel_count": 1,
@@ -14814,16 +14538,16 @@
       "id": "saint-rambert-d-albon",
       "name": "Saint-Rambert-d'Albon",
       "insee": "26325",
-      "wikidata": "Q219310",
+      "wikidata": null,
       "lat": 45.2883,
       "lon": 4.8299,
-      "population": 7001,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Présence d'une villa gallo-romaine située au bord du Rhône.\nPossiblement la station de Figlinis citée sur la table de Peutinger[réf. nécessaire].\n\nLa seigneurie :\n\nAu point de vue féodal, Saint-Rambert-d'Albon faisait partie du comté d'Albon.\nJusque vers la fin du XVIIe siècle, un péage y fut levé et appelé foires de Saint-Rambert et patte de Saint Rambert. Jusqu'en 1638 (date à laquelle il fut aliéné), il constitua un revenu pour le domaine royal.\nAvant 1790, Saint-Rambert-d'Albon était une paroisse du diocèse de Vienne et de la communauté d'Albon dont l'église était celle d'un ancien prieuré de bénédictins, de la filiation de l'Île-Barbe, qui fut supprimé au XVIIe siècle, et dont les dîmes appartenaient au curé, par abandon du prieur.\n\nEn 1790, celle paroisse est comprise dans la municipalité d'Albon.\nLe 20 mai 1860, elle en est distraite pour former une commune distincte du canton de…",
       "attractions": [],
       "unesco_sites": [],
       "monuments_historiques": [],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Saint-Rambert-d'Albon",
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -14964,11 +14688,11 @@
       "id": "saintes",
       "name": "Saintes",
       "insee": "17415",
-      "wikidata": "Q191126",
+      "wikidata": null,
       "lat": 45.7462,
       "lon": -0.6456,
-      "population": 25363,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "« Enfin délivrés des agréables liens qui nous retenaient, nous quittons les molles délices de Bordeaux et nous rapprochons de la ville des Santons, dans une campagne proche. »\n\n— Ausone, Épître au rhéteur Axius Paulus — IVe siècle\n\nDes traces de fossés et des vestiges de céramiques datant de la période finale du Néolithique (-2900 à -2500 avant l'ère chrétienne) localisés à proximité du lieu-dit de Diconche témoignent de l'occupation précoce de l'actuel territoire communal par les hommes de la civilisation de Peu-Richard. En 2005, des fouilles effectuées au Petit Chadignac ont révélé la présence d’un camp néolithique ainsi que des enclos de La Tène ancienne.\nS'il apparaît comme vraisemblable qu'un ou plusieurs oppida aient pu voir le jour sous l'impulsion du peuple celte des Santones, maîtres de la région depuis au moins le troisième siècle avant l'ère chrétienne, l'émergence d'une…",
       "attractions": [
         "Cathédrale Saint-Pierre",
@@ -14979,17 +14703,8 @@
         "Couvent des Jacobins"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "arc de Germanicus",
-        "cathédrale Saint-Pierre de Saintes",
-        "basilique Saint-Eutrope de Saintes",
-        "amphithéâtre de Saintes",
-        "abbaye aux Dames de Saintes",
-        "aqueduc de Saintes",
-        "couvent des Jacobins de Saintes",
-        "haras national de Saintes"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Saintes",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -15140,25 +14855,16 @@
       "id": "sarlat-la-caneda",
       "name": "Sarlat-la-Canéda",
       "insee": "24520",
-      "wikidata": "Q6381",
+      "wikidata": null,
       "lat": 44.906,
       "lon": 1.1994,
-      "population": 8763,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "L'origine de l'abbaye se perd dans les légendes. Jean Maubourguet a admis qu'elle a été créée dans la première moitié du IXe siècle par Pépin, roi d'Aquitaine de 817 à 832 puis de 834 à 838. Elle est contemporaine de l'abbaye de Paunat et de l'abbaye de Terrasson.\nL'abbaye fait partie des six grandes abbayes du Périgord (avec Paunat, Belvès, Saint-Front de Périgueux, Brantôme et Terrasson). Elle est la seule à avoir été épargnée par les Vikings car située à l'écart de la Dordogne et de ses affluents.\nD'après une charte de l'abbaye de Sarlat dont l'original a été perdu, en 886, Charles le Gros, empereur des Romains, roi de France, fait réparer l'église abbatiale édifiée en l'honneur du Sauveur du Monde, située dans le vicus de Sarlat, et la prend sous sa protection.\nLe chartrier de l'abbaye contient aussi une charte de Bernard, comte de Périgord, donnant l'abbaye Saint-Sauveur de Sarlat…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Sacerdos de Sarlat",
-        "maison de La Boétie",
-        "église Sainte-Marie de Sarlat",
-        "hôtel de ville de Sarlat-la-Canéda",
-        "couvent Sainte-Claire",
-        "chapelle des Pénitents bleus",
-        "hôtel de Vienne",
-        "hôtel Plamon"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Sarlat-la-Canéda",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -15215,18 +14921,16 @@
       "id": "saulce-sur-rhone",
       "name": "Saulce-sur-Rhône",
       "insee": "26337",
-      "wikidata": "Q219295",
+      "wikidata": null,
       "lat": 44.7054,
       "lon": 4.7891,
-      "population": 1892,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le territoire de la commune est traversé par la Via Agrippa. Une station est située au lieu-dit Bances (voir ce nom).\n\nLa terre fait partie de celle de Mirmande.\nLa commune actuelle correspond approximativement à l'ancienne paroisse de Bances qui fut supprimée au XIVe siècle puis rétablie au XVIIe siècle sous le nom de paroisse des Îles de Bayes.\nCette paroisse avait pour collateur l'évêque diocésain et pour décimateur l'abbé de Saou (en sa qualité de prieur de Saint-Didier de Mirmande).\nXVIIe siècle : présence d'une relais de poste.\n\nDictionnaire topographique du département de la Drôme :\n\n333 : Bantianis (Itinéraire de Bordeaux à Jérusalem) ou Vancianis (variation du ms. de Paris).\nVe siècle : Batiana (Table de Peutinger).\nVers 700 : Untiana (Anonyme de Ravenne).\n1179 : mention de la paroisse : ecclesia Bancianis (cartulaire de Saint-Chaffre, 33).\n1549 : mention du prieuré : prioratus…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "relais de poste aux chevaux"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Saulce-sur-Rhône",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -15482,11 +15186,11 @@
         "chapelle Notre-Dame de la Pépiole",
         "phare du Grand Rouveau",
         "église Saint-Pierre-aux-Liens de Six-Fours-les-Plages",
+        "jardin de la maison du Cygne",
         "villa Cécile",
         "La Fuite en Égypte",
         "Mise au tombeau",
-        "La Vie de Saint Pierre",
-        "Saint Antoine l'Hermite, Saint Clair et Sainte Christine"
+        "La Vie de Saint Pierre"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Six-Fours-les-Plages",
       "hotel_count": 2,
@@ -16034,9 +15738,9 @@
         "église Saint-Christophe de Tourcoing",
         "église Saint-Louis de Tourcoing",
         "Q22961082",
-        "hospice général de Tourcoing",
-        "église Notre-Dame-des-Anges de Tourcoing",
-        "église du Sacré-Cœur de Tourcoing"
+        "chapelle du Vœu du monastère des Bénédictines du Saint-Sacrement de Tourcoing",
+        "ancienne chambre de commerce et d'industrie de Tourcoing",
+        "hospice général de Tourcoing"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Tourcoing",
       "hotel_count": 1,
@@ -16276,19 +15980,16 @@
       "id": "val-de-reuil",
       "name": "Val-de-Reuil",
       "insee": "27701",
-      "wikidata": "Q921780",
+      "wikidata": null,
       "lat": 49.264,
       "lon": 1.2142,
-      "population": 13245,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Le territoire de la commune du Vaudreuil accueille l’une des neuf villes nouvelles initiées à partir de 1965 et créées par la loi du 10 juillet 1970. Leur objectif était, aux termes de la loi du 13 juillet 1983, « d'assurer un meilleur équilibre social, économique et humain dans des régions à forte concentration de population, en offrant des possibilités d'emploi et de logements, ainsi que des équipements publics et privés ».\nL'élaboration d'une première étude d'urbanisation du site de Poses-Tournedos est confiée en 1967 aux architectes de « l'Atelier de Montrouge », Gérard Thurnauer, Jean Renaudie, Pierre Riboulet et Jean-Louis Véret, dans la continuité de leurs premières missions pour des plans d'urbanisme à Rouen. Cette premières étude, présentée en avril 1968, permet de lancer les analyses approfondies du plan d'urbanisme de la ville nouvelle et de ses principes de mise en œuvre,…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "menhir de la Basse Crémonville",
-        "ferme de la Haute-Crémonville"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Val-de-Reuil",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -16344,25 +16045,16 @@
       "id": "valence",
       "name": "Valence",
       "insee": "26362",
-      "wikidata": "Q8848",
+      "wikidata": null,
       "lat": 44.9234,
       "lon": 4.9164,
-      "population": 64458,
-      "population_year": "2023",
-      "history_summary": "Note : le gentilé correspondant à Valence est Valentinois, mais le « Valentinois » désigne aussi une région géographique, historique et l'une des anciennes provinces de France ayant fait partie de la province du Dauphiné. Le comté, devenu duché de Valentinois n'avait pas Valence pour capitale car cette ville était une possession des comtes-évêques de Valence. Il y avait donc le comté de Valence (capitale Valence), d'une part, et le comté de Valentinois, d'autre part,.\n\nLa cité de Massalia, depuis longtemps en bons termes avec Rome, lui avait demandé de l'aide contre les Salyens qui ravageaient son territoire. L'intervention des Romains, dès 125 avant notre ère, assura sa sécurité mais la guerre se poursuivit contre les Allobroges chez qui les dynastes salyens avaient trouvé refuge. En août 121, l'armée de Quintus Fabius Maximus les écrase lors de la bataille du confluent (sous-entendu,…",
+      "population": null,
+      "population_year": null,
+      "history_summary": "Le nom commun valence est issu du latin valentia (« vigueur, courage ») via l'allemand Valenz. Le nom propre Valence est un patronyme et un toponyme.",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "cathédrale Saint-Apollinaire de Valence",
-        "Valence-Ville",
-        "kiosque Peynet",
-        "hôtel de ville de Valence",
-        "maison des Têtes de Valence",
-        "parc Jouvet",
-        "Pendentif",
-        "église Saint-Jean-Baptiste de Valence"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Valence_(Drôme)",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -16435,10 +16127,10 @@
         "château Anthoine",
         "chapelle de Brabois",
         "église Saint-Melaine de Vandœuvre-lès-Nancy",
-        "chapelle du centre hospitalier régional et universitaire de Nancy-Brabois",
-        "faculté des Sciences et Technologies",
-        "jardin botanique du Montet",
-        "plaque commémorative (création de messe) à Vandœuvre-lès-Nancy"
+        "plaque commémorative (création de messe) à Vandœuvre-lès-Nancy",
+        "Vierge de Pitié",
+        "Vierge à l'Enfant",
+        "Saint Mélaine"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Vandœuvre-lès-Nancy",
       "hotel_count": 1,
@@ -16476,9 +16168,9 @@
         "porte Saint-Vincent",
         "hôtel de ville de Vannes",
         "église Saint-Patern de Vannes",
-        "chapelle Saint-Yves de Vannes",
         "château-Gaillard",
-        "musée de la Cohue"
+        "chapelle Saint-Guen de Vannes",
+        "croix Fitzgerald"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Vannes",
       "hotel_count": 2,
@@ -16521,13 +16213,13 @@
       "unesco_sites": [],
       "monuments_historiques": [
         "Vanves - Malakoff",
-        "prieuré Sainte-Bathilde de Vanves",
         "église de la Sainte-Trinité de Vanves",
         "hôtel de ville de Vanves",
+        "prieuré Sainte-Bathilde de Vanves",
+        "église Saint-Rémy de Vanves",
         "cimetière de Vanves",
         "parc Frédéric-Pic",
-        "église Saint-Rémy de Vanves",
-        "groupe scolaire Gambetta"
+        "chapelle funéraire de la famille Baissin"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Vanves",
       "hotel_count": 1,
@@ -16643,8 +16335,8 @@
         "cathédrale Saint-Louis de Versailles",
         "jardin de Versailles",
         "Versailles-Chantiers",
-        "salle du Jeu de paume",
         "Versailles-Château–Rive-Gauche",
+        "salle du Jeu de paume",
         "synagogue de Versailles",
         "parc de Versailles"
       ],
@@ -16686,12 +16378,12 @@
       "monuments_historiques": [
         "synagogue de Vesoul",
         "église Saint-Georges de Vesoul",
-        "palais de justice de Vesoul",
-        "temple protestant de Vesoul",
-        "maison Petitperrin",
-        "monument aux morts des Allées",
         "collège de Marteroy",
-        "couvent des Ursulines de Vesoul"
+        "couvent des Ursulines de Vesoul",
+        "hôtel Baressols",
+        "hôtel Lyautey de Genevreuille",
+        "hôtel Pétremand",
+        "hôtel Simon Renard"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Vesoul",
       "hotel_count": 1,
@@ -16790,9 +16482,9 @@
         "église Saint-Pierre de Vienne",
         "cirque romain de Vienne",
         "théâtre antique de Vienne",
-        "escaliers antiques de Vienne",
-        "musée de l'industrie textile",
-        "pont Saint-Martin"
+        "chapelle Saint-Théodore de Vienne",
+        "château de la Bâtie",
+        "enceinte romaine de Vienne"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Vienne_(Isère)",
       "hotel_count": 1,
@@ -16814,11 +16506,11 @@
       "id": "vierzon",
       "name": "Vierzon",
       "insee": "18279",
-      "wikidata": "Q208538",
+      "wikidata": null,
       "lat": 47.2351,
       "lon": 2.0776,
-      "population": 25068,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Ancienne station préhistorique à Bellon (quartier situé au sud du Cher), avec atelier de taille du silex, Vierzon est probablement une des vingt villes détruites par Vercingétorix lors du siège d'Avaricum par César. Après la conquête, elle est probablement un oppidum gallo-romain, point de défense à l'entrée ouest du Berry, établi sur une butte (cette fois sur l'autre rive du Cher), exposé au midi, surveillant le confluent de l'Yèvre et du Cher et protégé par la forêt et la Sologne au nord.\n\nUn château y est bâti à l'époque mérovingienne.\n\nEn 903 est bâtie l'abbaye Saint-Pierre par les moines bénédictins, sur le lieu de l'actuel Hôtel-de-Ville. Ces moines venaient de l'abbaye de Dèvres (ou Deuvre) fondée en 843 à Saint-Georges-sur-la-Prée, saccagée par les Vikings. Ils transfèrent dans l'église de l'abbaye de Vierzon les reliques de sainte Perpétue, auparavant gardées à Dèvres. Ces…",
       "attractions": [
         "Église Notre-Dame",
@@ -16828,17 +16520,8 @@
         "Musée de Vierzon"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "usine de porcelaine Gaucher-Blin",
-        "jardin de l'abbaye de Vierzon",
-        "église Notre-Dame de Vierzon",
-        "beffroi de Vierzon",
-        "maison des Vicaires",
-        "maison, 55 rue du Maréchal-Joffre",
-        "maison à pans de bois, 36 rue du Maréchal-Joffre, rue du Marché-au-Blé",
-        "ateliers Célestin Gérard"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Vierzon",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -16947,11 +16630,11 @@
         "canal du Midi",
         "église de l'Invention-de-Saint-Étienne de Villeneuve-lès-Béziers",
         "groupe d'objets à Villeneuve-lès-Béziers",
+        "Monument de la République",
         "la Nativité",
         "Sainte Madeleine",
         "Saint Jacques",
-        "Saint Roch",
-        "autel (maître-autel) à Villeneuve-lès-Béziers"
+        "Saint Roch"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Villeneuve-lès-Béziers",
       "hotel_count": 1,
@@ -17130,24 +16813,19 @@
       "id": "villers-sur-mer",
       "name": "Villers-sur-Mer",
       "insee": "14754",
-      "wikidata": "Q323598",
+      "wikidata": null,
       "lat": 49.3113,
       "lon": 0.0061,
-      "population": 2440,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "L'occupation humaine du site de Villers est attestée par les archéologues depuis le premier siècle avant J.-C. puisque lors de la construction de nombreuses villas, au XIXe siècle, il a été trouvé des poteries datant de cette époque.\nCes poteries démontrent l'existence sur le site de Villers, au bord du Marais et en contrebas des collines, d'une « industrie ayant en partie pour base l'argile » en rapport avec « l'extraction de sel marin » qui s'est perpétuée jusqu'au XIXe siècle : la méthode consistant à laver les sables salés puis à porter à ébullition les eaux de lavage pour en extraire le sel après séchage.\nLe nom du lieu-dit « les Salines » en témoigne.\nL'occupation a perduré à l'époque romaine : il existait d'ailleurs une voie romaine succédant à une voie gauloise (lieu-dit la « Vé Maine) dans le même quartier où ont été trouvées les poteries gauloises.\nÀ la suite du recul du trait…",
       "attractions": [
         "Paléospace l'Odyssée",
         "Falaises des vaches noires"
       ],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-Martin de Villers-sur-Mer",
-        "château de Villers",
-        "Saint Joseph père nourricier du Christ",
-        "statuaire, verrières à Villers-sur-Mer"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Villers-sur-Mer",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -17374,19 +17052,16 @@
       "id": "yffiniac",
       "name": "Yffiniac",
       "insee": "22389",
-      "wikidata": "Q868555",
+      "wikidata": null,
       "lat": 48.4692,
       "lon": -2.6862,
-      "population": 5074,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "La tradition orale traduit Yffiniac par ici finit l'eau ; hic finit aquam en latin, certainement parce que la localité est implantée au fond d'une baie où se rejoignent deux cours d'eau, le Camoy et l'Urne.\n\nYffiniac dépend de l'évêché de Saint-Brieuc dès 1432.\n\nLe bourg est épargné par l'épidémie de peste qui a lieu en 1500.\n\nYffiniac élit sa première municipalité au début de 1790 et devient le chef-lieu d'un canton jusqu'au 27 octobre 1801.\n\nLes habitants d'Hillion, Yffiniac et Langueux se livrent au colportage du sel qui était extrait des salines de Langueux et était réputé pour sa blancheur éclatante et son goût ; on vendait aussi les résidus, attachés aux parois des chaudières qui avaient servi à l'évaporation de l'eau de mer et qui formaient un sel de moins bonne qualité.\n\nLe monument aux morts porte les noms des 139 soldats morts pour la Patrie :\n\n119 sont morts durant la…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "église Saint-Aubin d'Yffiniac",
-        "chapelle Saint-Laurent-des-Sept-Saints d'Yffiniac"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Yffiniac",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -17406,25 +17081,16 @@
       "id": "egletons",
       "name": "Égletons",
       "insee": "19073",
-      "wikidata": "Q274525",
+      "wikidata": null,
       "lat": 45.4245,
       "lon": 2.0338,
-      "population": 4341,
-      "population_year": "2023",
+      "population": null,
+      "population_year": null,
       "history_summary": "Cette importante cité médiévale est en 1059 la capitale de la famille des seigneurs de Ventadour.\nDepuis leur imposante forteresse, véritable nid d’aigle sur un piton rocheux dont les vestiges (restaurés et consolidés) témoignent encore de la puissance, les Ventadour firent la fortune d'Égletons, assurèrent sa prospérité et furent à l'origine d'une riche tradition d'art et de culture, celle de la fin' amor : la poésie des troubadours. Bernard de Ventadour, l'un des plus célèbres d'entre eux, a su chanter à travers toute l'Europe cette civilisation courtoise raffinée. Égletons conserve aujourd'hui encore des restes de cette place forte, ses remparts aux cinq portes qui arborent les armes des Ventadour, son église Saint-Antoine et son clocher du XIIe siècle armé de mâchicoulis, sa chapelle des Pénitents.\nSous la direction de Louis Godefroy, Compagnon de la Libération, les FTPF mènent des…",
       "attractions": [],
       "unesco_sites": [],
-      "monuments_historiques": [
-        "porte provenant des ruines du château de Ventadour",
-        "église Saint-Antoine-l'Ermite d'Égletons",
-        "village de vacances du Gril",
-        "groupe d'objets à Égletons",
-        "paire de vases décoratifs à Égletons",
-        "Vierge de Pitié",
-        "reliquaire-monstrance (reliquaire à monstrance cylindrique horizontale) à Égletons",
-        "lycée polyvalent Pierre Caraminot d'Egletons"
-      ],
-      "wikipedia_url": "https://fr.wikipedia.org/wiki/Égletons",
+      "monuments_historiques": [],
+      "wikipedia_url": null,
       "hotel_count": 1,
       "hotels": [
         {
@@ -17506,9 +17172,9 @@
         "avenue de Champagne",
         "hôtel de ville d'Épernay",
         "synagogue d'Épernay",
-        "fort Chabrol",
         "Maison Belle Époque",
-        "centre hospitalier Auban-Moët"
+        "fort Chabrol",
+        "hôtel de la Caisse d'épargne d'Épernay"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Épernay",
       "hotel_count": 1,
@@ -17545,11 +17211,11 @@
         "basilique Saint-Maurice d'Épinal",
         "château d'Épinal",
         "imagerie d'Épinal",
-        "église Notre-Dame-au-Cierge d'Épinal",
-        "maison du Bailli",
         "maison romaine d'Épinal",
         "chapelle Saint-Michel d'Épinal",
-        "livre liturgique (évangéliaire) à Épinal"
+        "livre liturgique (évangéliaire) à Épinal",
+        "église Notre-Dame-au-Cierge d'Épinal",
+        "maison du Bailli"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Épinal",
       "hotel_count": 1,
@@ -17623,9 +17289,9 @@
         "collégiale Saint-Martin d'Étampes",
         "église Saint-Gilles d'Étampes",
         "hôtel de ville d'Étampes",
-        "prieuré d'Étampes",
-        "vestiges des anciens remparts d'Étampes",
-        "théâtre intercommunal d'Étampes"
+        "arbre des sibylles",
+        "église Saint-Basile d'Étampes",
+        "hôtel Anne de Pisseleu"
       ],
       "wikipedia_url": "https://fr.wikipedia.org/wiki/Étampes",
       "hotel_count": 1,
